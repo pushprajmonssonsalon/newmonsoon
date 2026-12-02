@@ -1,4 +1,6 @@
 "use client";
+import { ProfileLinks } from "../../components/company/ProfileLayout";
+import { companyInfo } from "../../data/companyInfo";
 import { useState } from "react";
 import "./contactus.css";
 import CustomInput from "../../components/customInputs/CustomInput";
@@ -205,6 +207,7 @@ export default function ContactUs() {
         />
       </Helmet>
       <div className="mb-20">
+        <div className="max-w-7xl mx-auto px-6"><ProfileLinks /></div>
         <div className="w-[90%] md:w-[80%] mx-auto h-full my-10 gap-9 md:gap-0  flex items-center justify-center">
           <div className="flex flex-col gap-9 md:gap-0 md:flex-row relative z-0 w-full items-center justify-between">
             <div className="w-full text-center md:text-left md:w-[calc(100%-350px)] lg:w-[calc(100%-400px)] relative z-2">
@@ -285,7 +288,7 @@ export default function ContactUs() {
             <div className="w-full h-[350px]">
               <iframe
                 title="Monsoon Salon head office on Google Maps"
-                src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3504.6701034106613!2d77.267363!3d28.549634!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ce24a702d1c55%3A0x9a5500a8d4eee992!2sMonsoon%20Salon%20Head%20Office!5e0!3m2!1sen!2sin!4v1695618174537!5m2!1sen!2sin"
+                src={`https://maps.google.com/maps?q=${encodeURIComponent(companyInfo.headquarters.address)}&output=embed`}
                 width="100%"
                 height="100%"
                 style={{ border: 0 }}
@@ -325,12 +328,11 @@ export default function ContactUs() {
                   Address
                 </h2>
                 <a
-                  href="https://www.google.com/maps?q=28.549634,77.267363"
+                  href={`https://www.google.com/maps?q=${encodeURIComponent(companyInfo.headquarters.address)}`}
                   className="text-gray-600 text-sm md:text-base"
                 >
                   {" "}
-                  The Professional Hair Salon & Spa (India) Pvt. Ltd., Plot No -
-                  31, Okhla Industrial Estate,hase - 3, New Delhi - 110020
+                  {companyInfo.headquarters.address}
                 </a>
               </div>
             </div>

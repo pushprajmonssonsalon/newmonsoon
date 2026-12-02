@@ -1,11 +1,26 @@
 // AnimatedNumber.jsx - Component
-import React from 'react';
-import { useCounDown } from '../../utils/hooks/useCountDown';
+import React, { useEffect, useRef } from 'react';
 
 export const AnimatedNumber = ({ value, suffix = '', duration = 2000, className = '' }) => {
-  // Extract number from string (e.g., "212+" -> 212)
+  // Render the final fact on the server; only its appearance is animated.
   const numericValue = parseInt(value.toString().replace(/[^0-9]/g, ''));
-  const { count, countRef } = useCounDown(numericValue, duration);
+  const countRef = useRef(null);
+  useEffect(() => {
+    const element = countRef.current;
+    if (!element || !Number.isFinite(numericValue) || !('IntersectionObserver' in window) ||
+        window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    let animation;
+    const observer = new IntersectionObserver(([entry]) => {
+      if (!entry.isIntersecting) return;
+      if (element.animate) animation = element.animate(
+        [{ transform: 'translateY(4px)', opacity: 0.65 }, { transform: 'translateY(0)', opacity: 1 }],
+        { duration: Math.min(duration, 600), easing: 'ease-out' }
+      );
+      observer.disconnect();
+    });
+    observer.observe(element);
+    return () => { observer.disconnect(); animation?.cancel(); };
+  }, [numericValue, duration]);
 
   // Format number with commas
   const formatNumber = (num) => {
@@ -14,7 +29,7 @@ export const AnimatedNumber = ({ value, suffix = '', duration = 2000, className 
 
   return (
     <span ref={countRef} className={className}>
-      {formatNumber(count)}{suffix}
+      {Number.isFinite(numericValue) ? formatNumber(numericValue) : value}{suffix}
     </span>
   );
 };

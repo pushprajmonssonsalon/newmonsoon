@@ -1,3 +1,4 @@
+import { salonFormats } from "../../data/companyInfo";
 import Script from "next/script";
 import Newfranchise from "../../screens/newfranchisepage";
 import FaqSection from "../../components/FaqSection";
@@ -33,7 +34,7 @@ export default function Page() {
       hasOfferCatalog: {
         "@type": "OfferCatalog",
         name: "Salon franchise models",
-        itemListElement: ["Monsoon Salon", "Monsoon Pro Salon", "Smart Salon (Pro Plus)"].map((n) => ({
+        itemListElement: salonFormats.map(({ name: n }) => ({
           "@type": "Offer",
           itemOffered: { "@type": "Service", name: `${n} franchise` },
         })),

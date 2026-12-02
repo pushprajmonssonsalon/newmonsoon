@@ -1,4 +1,6 @@
 "use client";
+import { companyInfo } from "../../data/companyInfo";
+
 import { BsInstagram } from "react-icons/bs";
 import { FaFacebook, FaYoutube, FaTwitter, FaPinterest } from "react-icons/fa";
 import { Link } from 'react-router-dom';
@@ -38,6 +40,8 @@ const NewFooter = () => {
             <li><Link to="/best-salon-franchise-in-india">Best Salon Franchise</Link></li>
             <li><Link to="/affordable-salon-franchise">Affordable Salon Franchise</Link></li>
             <li><Link to="/about-us">About</Link></li>
+            <li><Link to={companyInfo.profileUrl}>Company Profile</Link></li>
+            <li><Link to={companyInfo.founder.profileUrl}>Our Leadership</Link></li>
             <li><Link to="/contact-us">Contact</Link></li>
             <li><Link to="/privacypolicy">Privacy Policy</Link></li>
           </ul>
@@ -56,18 +60,18 @@ const NewFooter = () => {
         <div>
           <h2 className="text-white font-semibold mb-4">Follow Us</h2>
          <div className='flex flex-row gap-x-3 md:gap-x-5'>
-               <a target="_blank" rel="noopener noreferrer" aria-label="Follow Monsoon Salon on Instagram" href={"https://www.instagram.com/monsoonsalon/"} ><span className='text-md font-light text-white cursor-pointer hover:scale-110'><BsInstagram /></span></a>
-               <a target="_blank" rel="noopener noreferrer" aria-label="Follow Monsoon Salon on Facebook" href={"https://www.facebook.com/monsoonsalon/"}><span className='text-md font-light text-white cursor-pointer hover:scale-110'><FaFacebook /></span></a>
-               <a target="_blank" rel="noopener noreferrer" aria-label="Follow Monsoon Salon on YouTube" href={"https://www.youtube.com/user/monsoonsalon"}><span className='text-md font-light text-white cursor-pointer hover:scale-110'><FaYoutube /></span></a>
-               <a target="_blank" rel="noopener noreferrer" aria-label="Follow Monsoon Salon on X (Twitter)" href={"https://twitter.com/monsoonsalon"}><span className='text-md font-light text-white cursor-pointer hover:scale-110'><FaTwitter /></span></a>
-               <a target="_blank" rel="noopener noreferrer" aria-label="Follow Monsoon Salon on Pinterest" href={"https://in.pinterest.com/monsoonsalon/"}><span className='text-md font-light text-white cursor-pointer hover:scale-110'><FaPinterest /></span></a>
+               <a target="_blank" rel="noopener noreferrer" aria-label="Follow Monsoon Salon on Instagram" href={companyInfo.socialProfiles.instagram} ><span className='text-md font-light text-white cursor-pointer hover:scale-110'><BsInstagram /></span></a>
+               <a target="_blank" rel="noopener noreferrer" aria-label="Follow Monsoon Salon on Facebook" href={companyInfo.socialProfiles.facebook}><span className='text-md font-light text-white cursor-pointer hover:scale-110'><FaFacebook /></span></a>
+               <a target="_blank" rel="noopener noreferrer" aria-label="Follow Monsoon Salon on YouTube" href={companyInfo.socialProfiles.youtube}><span className='text-md font-light text-white cursor-pointer hover:scale-110'><FaYoutube /></span></a>
+               <a target="_blank" rel="noopener noreferrer" aria-label="Follow Monsoon Salon on X (Twitter)" href={companyInfo.socialProfiles.twitter}><span className='text-md font-light text-white cursor-pointer hover:scale-110'><FaTwitter /></span></a>
+               <a target="_blank" rel="noopener noreferrer" aria-label="Follow Monsoon Salon on Pinterest" href={companyInfo.socialProfiles.pinterest}><span className='text-md font-light text-white cursor-pointer hover:scale-110'><FaPinterest /></span></a>
             </div>
         </div>
       </div>
 
       <div className="border-t border-neutral-700 mt-4 pt-2 px-3 text-center text-sm text-neutral-400">
-         <div className='text-sm md:text-md mb-5 font-light text-white text-center mt-3'>The Professional Hair Salon & Spa (India) Pvt. Ltd.</div>
-         <div className='text-sm md:text-md font-light text-white text-center mt-3'>Address: Plot No-31 Okhla Industrial Estate, Phase – 3, South Delhi, New Delhi – 110020</div>
+         <div className='text-sm md:text-md mb-5 font-light text-white text-center mt-3'>{companyInfo.legalDisclosureName}</div>
+         <div className='text-sm md:text-md font-light text-white text-center mt-3'>Address: {companyInfo.headquarters.address}</div>
      
       </div>
     </footer>
@@ -110,8 +114,8 @@ const NewFooter = () => {
          </div>
       </div>
       <div className='border-t-2 border-white mt-4 pt-2'>
-         <div className='text-sm md:text-md mb-5 font-light text-white text-center mt-3'>The Professional Hair Salon & Spa (India) Pvt. Ltd.</div>
-         <div className='text-sm md:text-md font-light text-white text-center mt-3'>Address: Plot No-31 Okhla Industrial Estate, Phase – 3, South Delhi, New Delhi – 110020</div>
+         <div className='text-sm md:text-md mb-5 font-light text-white text-center mt-3'>{companyInfo.legalDisclosureName}</div>
+         <div className='text-sm md:text-md font-light text-white text-center mt-3'>Address: {companyInfo.headquarters.address}</div>
       </div>
    </div> */}
 

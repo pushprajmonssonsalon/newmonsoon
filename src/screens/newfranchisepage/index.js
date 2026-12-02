@@ -1,4 +1,7 @@
 "use client";
+import { ProfileLinks } from "../../components/company/ProfileLayout";
+import { companyInfo, networkSummary, technologyDescription, salonFormats } from "../../data/companyInfo";
+
 import { Box } from "@mui/material";
 import { useCallback, useEffect, useState } from "react";
 import { useLocation, useNavigate } from "react-router-dom";
@@ -36,14 +39,14 @@ const initialData = {
 };
 const salonData = [
   {
-    name: "Monsoon",
+    name: "Monsoon", label: "Monsoon Salon",
   },
 
   {
-    name: "Monsoon Pro",
+    name: "Monsoon Pro", label: "Monsoon PRO",
   },
   {
-    name: "Smart Salon",
+    name: "Smart Salon", label: "Pro Plus",
   },
 ];
 const images = [
@@ -80,7 +83,7 @@ export default function Newfranchise() {
   const salonFranchiseDiscription = [
     {
       image: <FaLocationArrow className="text-black text-[2.5rem]  " />,
-      heading: "111+ locations",
+      heading: `${companyInfo.network.salonCountDisplay} salons`,
       subHeading: "Two unique business solutions: Salon & Studio",
     },
     {
@@ -90,7 +93,7 @@ export default function Newfranchise() {
     },
     {
       image: <FaCity className="text-black text-[2.5rem]  " />,
-      heading: "79 Cities 05 Union Territories",
+      heading: companyInfo.network.cityCountDisplay,
       subHeading: "Continued Business Support Operations, HR, Marketing",
     },
     {
@@ -308,7 +311,7 @@ export default function Newfranchise() {
       label: "Salon Type*",
       value: formValues?.salonType,
       options: salonData?.map((item) => ({
-        name: item.name,
+        name: item.label || item.name,
         value: item.name,
       })),
       error: !!formErrors.salonType,
@@ -405,24 +408,24 @@ export default function Newfranchise() {
   const brands = [
     {
       id: 1,
-      name: "PRO PLUS Smart Salon",
+      name: salonFormats[2].name,
       image: monsoonsalonproplus, // update path
       description:
-        "Premium smart salon model ideal for metro & high-street locations.",
+        salonFormats[2].description,
     },
     {
       id: 2,
-      name: "Monsoon Pro Salon",
+      name: salonFormats[1].name,
       image: monsoonsalonpro,
       description:
-        "Mid-range professional salon model with strong ROI & brand support.",
+        salonFormats[1].description,
     },
     {
       id: 3,
-      name: "Monsoon Salon",
+      name: salonFormats[0].name,
       image: monsoonsalon,
       description:
-        "Affordable entry model with trusted brand presence across India.",
+        salonFormats[0].description,
     },
   ];
   console.log(formValues, "formvalues");
@@ -711,17 +714,10 @@ export default function Newfranchise() {
             <h1 className="font-bold text-xl  px-6  md:text-[2.5rem] mb-4">
               Looking For Salon Franchise In India ?
             </h1>
+            <ProfileLinks />
 
             <p className="discriptionText ">
-              Choose Monsoon Salon is a business that is always changing. We are
-              a company of salons that use technology to run their businesses
-              more efficiently and earn 30% more money. Our ecosystem works with
-              both online and offline systems, which gives us an edge over our
-              competitors. There are more than 111 Monsoon Salon franchises and
-              more than 1,000 beauty and makeup experts all over India. It is
-              the fastest-growing salon and the best salon franchise in India.
-              Also on the list of the best salon franchises in India is Monsoon
-              Salon.
+              Monsoon Salon operates a {companyInfo.network.businessModel} model, with {networkSummary}. {technologyDescription}
             </p>
             <p className="discriptionText ">
               As one of the{" "}

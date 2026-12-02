@@ -1,9 +1,10 @@
 import ContactUs from "../../screens/contactus";
+import { companyInfo } from "../../data/companyInfo";
 import { buildMetadata, jsonLd, pageSchema, breadcrumbSchema } from "../../lib/seo";
 
 const title = "Contact Us | Monsoon Salon Franchise Team";
 const description =
-  "Reach out to Monsoon Salon today and explore exciting opportunities to join our growing saloon franchise business network in India.";
+  `Contact Monsoon Salon's franchise team. Business address: ${companyInfo.headquarters.address}. Find contact details and send an enquiry.`;
 
 export const metadata = buildMetadata({
   title,

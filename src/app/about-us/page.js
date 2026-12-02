@@ -1,11 +1,11 @@
+import { companyDescriptions } from "../../data/companyInfo";
 import About from "../../screens/about/About";
 import { buildMetadata, jsonLd, pageSchema, breadcrumbSchema, faqSchema } from "../../lib/seo";
 import FaqSection from "../../components/FaqSection";
 import { aboutFaqs } from "../../screens/faqData";
 
 const title = "About Monsoon Salon | Leading Salon Franchise Opportunities";
-const description =
-  "Monsoon Salon is a leader in salon franchise opportunities. Join our trusted brand and benefit from premium beauty services and expert franchise support.";
+const description = companyDescriptions.short;
 
 export const metadata = buildMetadata({
   title,

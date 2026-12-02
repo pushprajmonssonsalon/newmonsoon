@@ -1,0 +1,130 @@
+{
+  "implementationDate": "2026-12-02",
+  "deploymentStatus": "Implemented and validated locally; not deployed to EC2 or published elsewhere.",
+  "createdFiles": [
+    "docs/company-entity-implementation.json",
+    "docs/company-reindex-urls.txt",
+    "docs/company-seo-validation.json",
+    "scripts/check-company-seo.cjs",
+    "src/app/company-profile/page.js",
+    "src/app/leadership/shubhi-johari/page.js",
+    "src/components/company/ProfileLayout.js",
+    "src/data/companyInfo.js"
+  ],
+  "modifiedFiles": [
+    "package.json",
+    "src/app/about-us/page.js",
+    "src/app/best-salon-franchise-in-india/page.js",
+    "src/app/contact-us/page.js",
+    "src/app/franchise-enquiry/page.js",
+    "src/app/page.js",
+    "src/app/salon-location-near-me/[id]/page.js",
+    "src/app/salons/[city]/page.js",
+    "src/app/sitemap.js",
+    "src/components/Header.js",
+    "src/components/landing/LandingPage.js",
+    "src/components/mainTextcomponent/AnimatedNumber.js",
+    "src/lib/franchiseData.js",
+    "src/lib/llms.js",
+    "src/lib/seo.js",
+    "src/screens/about/About.js",
+    "src/screens/contactus/index.js",
+    "src/screens/faqData.js",
+    "src/screens/footer/index.js",
+    "src/screens/newfranchisepage/index.js",
+    "src/screens/utils/dummydata.js"
+  ],
+  "newPages": [
+    "/company-profile",
+    "/leadership/shubhi-johari"
+  ],
+  "existingPagesUpdated": [
+    "/",
+    "/about-us",
+    "/contact-us",
+    "/franchise-enquiry",
+    "/franchise/cost",
+    "/best-salon-franchise-in-india",
+    "/affordable-salon-franchise",
+    "/salons/[city]",
+    "/salon-location-near-me/[id]",
+    "Shared footer and Organization schema across all pages"
+  ],
+  "outdatedInformationCorrected": [
+    "79-city claims replaced with approximately 70 cities",
+    "Separate 230+ locations claim replaced with the combined 111+ salon network",
+    "Old 77-city/5-Union-Territory expansion narrative and current 4/5-Union-Territory claims removed",
+    "Old Plot No-31 head-office address and map destinations updated",
+    "Unverified ownership/operator assertion removed from FAQs, Organization legalName and llms introduction; existing legal disclosure retained",
+    "Unsupported dated expansion targets and 30%-more-money statement removed",
+    "Reversed salon format positioning corrected; legacy form submission values preserved"
+  ],
+  "centralConfiguration": "src/data/companyInfo.js contains approved identities, descriptions, network, address, contact, social profiles, formats, financials, brands, technology, founder information, FAQs and fixed content-update date.",
+  "financialInformation": "Company Profile is the primary financial source: management-reported approximately INR 48 crore for FY 2025-26, separately identified approximately INR 100 crore annualised revenue run-rate, and over 50% growth for two consecutive unspecified years. Founder financial achievements link to that context. No legal-entity financial attribution, audited claim or forecast is introduced.",
+  "companyProfile": "About, official facts, business address, financial performance, turnover answer, revenue streams, 100% franchise model, salon formats, technology, associated brands, leadership and 13 visible FAQs.",
+  "founderProfile": "Professional introduction, entrepreneurial journey, education, responsibilities, achievements, brand associations, future plans, industry invitation/association/planned 2027 participation, official LinkedIn and seven visible FAQs. Optional approved portrait is supported but not rendered.",
+  "associatedBrands": "Argatin and Spring H2O have distinct Brand IDs and separate positioning in the company and founder profiles. No external URLs, legal ownership or unsupported product claims are invented.",
+  "proprietaryTechnology": "Approved ERP/billing/app/integration description and capabilities included in company profile and relevant shared franchise pages. No private architecture or customer data published.",
+  "organizationSchema": "One existing primary Organization identity retained at https://www.monsoonsalon.com/#organization; central description, 2012 foundingDate, updated address and founder Person reference added. Existing verified-in-application contacts, logo and social profiles retained. Unverified legalName/CIN omitted from schema.",
+  "personSchema": "One Person at https://www.monsoonsalon.com/leadership/shubhi-johari#person, as mainEntity of ProfilePage, connected via worksFor to the Organization and via founder in the Organization. Supplied college and LinkedIn included.",
+  "otherStructuredData": "AboutPage/mainEntity and breadcrumbs added to company profile; ProfilePage/breadcrumbs for founder; distinct Brand objects; local salon relationships use brand instead of an unverified corporate parentOrganization. JSON-LD serialization escapes less-than characters.",
+  "faqImprovements": "Existing FAQ answers corrected without removing existing markup. 13 company and seven founder visible FAQ answers added with native HTML details. No new FAQ-rich-result eligibility claim or new profile FAQPage markup.",
+  "serverRendering": "Both profiles are statically generated server pages. Key company facts and financial context appear in normal initial HTML. 95 generated static HTML pages checked.",
+  "animatedCounters": "Final numbers are rendered immediately and remain semantically correct. Optional intersection-triggered appearance animation replaces counting from zero and respects reduced-motion preferences.",
+  "metadata": "New title/description/Open Graph/Twitter/self-canonical metadata; homepage/about/contact/best-franchise descriptions updated; company statistics share central values.",
+  "internalLinks": "Profile cross-links, homepage, About, Contact, footer, franchise enquiry and reusable franchise landing pages link to the company/founder pages. Financial achievements link to company financial context.",
+  "sitemap": "Both profiles added. Removed request-time lastmod regeneration. Actual content-update date used for edited content and API updatedAt used where available for individual salon records. Unknown timestamps omitted.",
+  "canonicals": "New pages self-canonicalise to preferred HTTPS www URLs; existing valid route URLs and canonical behaviour preserved.",
+  "dynamicContentAudit": {
+    "publicApi": "https://www.monsoonsalon.com/api/salons",
+    "directoryRecordsInspected": 123,
+    "conflictingNetworkClaimFields": 0,
+    "databaseWrites": 0,
+    "notes": "Directory records and per-city listing counts retained. These are distinct from the approved combined network statement."
+  },
+  "validation": {
+    "productionBuild": "npm run build passed with isolated NEXT_DIST_DIR=.next-company-validation; 101 generated static entries, 70 city pages.",
+    "syntax": "All 101 JavaScript/JSX source modules parse.",
+    "automatedChecksPassed": 32,
+    "validationReport": "docs/company-seo-validation.json",
+    "lint": "No ESLint dependency/configuration/script installed; existing build skips lint. No configuration or dependencies added solely for lint.",
+    "types": "No TypeScript project/dependency exists. Next build validity check completed.",
+    "limits": [
+      "No live forms submitted, emails sent or database records modified.",
+      "No browser automation, ESLint configuration or TypeScript project is installed.",
+      "Google Rich Results Test and Search Console URL Inspection require a separate check after deployment; this script validates rendered HTML and structured-data shapes locally."
+    ]
+  },
+  "intentionallyExcluded": [
+    "CIN and verified legalName/operator/trademark/shareholding claims: relationship not verified",
+    "Financial attribution to a registered legal company or to system-wide franchise sales",
+    "Founder portrait: no identifiable approved professional photograph in project",
+    "Birth date, degree subject/year, awards, valuation, net worth and profit amounts",
+    "Run-rate reporting date and specific growth financial years not supplied",
+    "Current state/Union Territory totals",
+    "Brand website URLs and dermatologically-tested/vegan/GMO-free claims",
+    "No new standalone thin brand pages, duplicate company/founder pages or blog pages"
+  ],
+  "reindexing": {
+    "urlCount": 216,
+    "completeList": "docs/company-reindex-urls.txt",
+    "priority": [
+      "https://www.monsoonsalon.com/company-profile",
+      "https://www.monsoonsalon.com/leadership/shubhi-johari",
+      "https://www.monsoonsalon.com/",
+      "https://www.monsoonsalon.com/about-us",
+      "https://www.monsoonsalon.com/franchise-enquiry",
+      "https://www.monsoonsalon.com/best-salon-franchise-in-india",
+      "https://www.monsoonsalon.com/franchise/cost",
+      "https://www.monsoonsalon.com/affordable-salon-franchise",
+      "https://www.monsoonsalon.com/contact-us"
+    ],
+    "notes": "Complete sitemap URL list supplied because shared footer/Organization details changed across the site. Submit sitemap and inspect important URLs after production deployment; no Search Console submissions made."
+  },
+  "documentationReviewed": [
+    "https://developers.google.com/search/docs/appearance/structured-data/organization",
+    "https://developers.google.com/search/docs/appearance/structured-data/profile-page",
+    "https://developers.google.com/search/docs/appearance/structured-data/sd-policies",
+    "https://schema.org/Brand"
+  ]
+}

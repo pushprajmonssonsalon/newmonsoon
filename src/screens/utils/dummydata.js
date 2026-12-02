@@ -1,3 +1,4 @@
+import { companyInfo, associatedBrands } from "../../data/companyInfo";
 import LOCAL_IMAGES from "./localImages";
 import { FaRegHourglassHalf } from "react-icons/fa6";
 export const citiesJson = [
@@ -174,7 +175,7 @@ export const salonFranchiseDiscription = [
   },
   {
     image: LOCAL_IMAGES.calenderIcon,
-    heading: "230+ locations",
+    heading: `${companyInfo.network.salonCountDisplay} salons`,
     subHeading: "Two unique business solutions: Salon & Studio",
   },
   {
@@ -184,7 +185,7 @@ export const salonFranchiseDiscription = [
   },
   {
     image: LOCAL_IMAGES.calenderIcon,
-    heading: "79 Cities Pan-India",
+    heading: `${companyInfo.network.cityCountDisplay} across India`,
     subHeading: "Continued Business Support Operations, HR, Marketing",
   },
 ];
@@ -198,7 +199,7 @@ export const brandsImg = [
   },
   {
     brandUrl: LOCAL_IMAGES.springIcon,
-    name:"Spring H2o",
+    name: associatedBrands[1].name,
     name2:"Beauty salon franchise",
     name3:"monsoon franchise opportunity"
   },
