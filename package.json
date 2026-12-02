@@ -30,6 +30,7 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
+    "check:company": "node scripts/check-company-seo.cjs",
     "start": "next start",
     "convert:images": "node scripts/convert-to-webp.js",
     "dev:warm": "node scripts/warm.js",

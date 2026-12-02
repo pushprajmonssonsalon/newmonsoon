@@ -1,4 +1,5 @@
 import { SITE_URL, ORG } from "./seo";
+import { companyInfo, companyDescriptions, companyFaqs, founderFaqs } from "../data/companyInfo";
 import { SHOW_AESTHETICS } from "./features";
 import { getSalons } from "./api";
 import { aestheticServices, aestheticFaqs } from "../screens/aesthetics/data";
@@ -7,8 +8,10 @@ import { groupByCity } from "./cities";
 import { INVESTMENT_BAND, LAST_UPDATED, costFaqs, bestFaqs, affordableFaqs } from "./franchiseData";
 
 const pages = [
+  ["Company Profile", companyInfo.profileUrl, "Official management-reported financial information, franchise business model, technology, associated brands and leadership."],
+  ["Shubhi Johari", companyInfo.founder.profileUrl, "Founder & CEO biography, education, leadership, achievements and future plans."],
   ["Home", "/", "Overview of Monsoon Salon, India's leading unisex salon franchise chain."],
-  ["Franchise enquiry", "/franchise-enquiry", "Salon franchise models (Monsoon, Monsoon Pro, Smart Salon), benefits and the franchise enquiry form."],
+  ["Franchise enquiry", "/franchise-enquiry", "Salon franchise formats (Monsoon Salon, Monsoon PRO, Pro Plus), benefits and the franchise enquiry form."],
   ["Franchise cost", "/franchise/cost", `Salon franchise investment: ${INVESTMENT_BAND}, by model. Last updated ${LAST_UPDATED}.`],
   ["Best salon franchise in India", "/best-salon-franchise-in-india", "How to choose a salon franchise in India and why Monsoon Salon is a strong option."],
   ["Affordable salon franchise", "/affordable-salon-franchise", `Low investment salon franchise models starting from ${INVESTMENT_BAND.split(" to ")[0]}.`],
@@ -29,7 +32,7 @@ export async function buildLlmsTxt() {
   return [
     `# ${ORG.name}`,
     "",
-    `> Monsoon Salon, run by ${ORG.legalName}, is a unisex salon and spa chain and salon-franchise brand in India with hair, beauty, makeup, nail and aesthetic services.`,
+    `> ${companyDescriptions.short} ${companyDescriptions.business}`,
     "",
     "## Key pages",
     ...pages.map(([name, path, desc]) => `- [${name}](${SITE_URL}${path}): ${desc}`),
@@ -62,6 +65,14 @@ export async function buildLlmsFull() {
   });
   return [
     await buildLlmsTxt(),
+    "# Company information (official management-reported)",
+    "",
+    qa(companyFaqs),
+    "",
+    "# Founder and leadership",
+    "",
+    qa(founderFaqs),
+    "",
     "# Franchise FAQs",
     "",
     qa(franchiseFaqs),

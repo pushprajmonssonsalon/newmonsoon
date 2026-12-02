@@ -1,12 +1,13 @@
 // FAQ copy for the AEO/FAQPage sections. Edit answers here - the on-page
 // accordion and the FAQPage JSON-LD are both generated from these lists.
 import { SHOW_AESTHETICS } from "../lib/features";
+import { companyInfo, companyDescriptions, networkSummary, salonFormats } from "../data/companyInfo";
 
 export const homeFaqs = [
   {
     title: "What is Monsoon Salon?",
     details:
-      "Monsoon Salon is a unisex salon and spa chain and salon-franchise brand in India, offering hair, beauty, makeup, nail and aesthetic services through 111+ locations. It is run by The Professional Hair Salon & Spa (India) Pvt. Ltd.",
+      companyDescriptions.short,
   },
   {
     title: "Which services does Monsoon Salon offer?",
@@ -16,12 +17,12 @@ export const homeFaqs = [
   {
     title: "Where are Monsoon Salon outlets located?",
     details:
-      "Monsoon Salon has outlets across many cities and union territories in India. Use the Locations page to find the salon nearest to you, with its address, map and contact details.",
+      `Monsoon Salon has ${networkSummary}. Use the Locations page to find the salon nearest to you, with its address, map and contact details.`,
   },
   {
     title: "Is Monsoon Salon a good salon franchise opportunity in India?",
     details:
-      "Monsoon Salon offers a technology-backed franchise model with brand support, training and operations help. Investment ranges from about ₹15 lakh to ₹3 crore, and investors can choose between the Monsoon, Monsoon Pro and Smart Salon models depending on budget and location.",
+      `Monsoon Salon operates a ${companyInfo.network.businessModel} model with brand support, training, technology and operations help. Investment ranges from about ₹15 lakh to ₹3 crore, depending on format, size and location.`,
   },
   {
     title: "How can I book an appointment or contact Monsoon Salon?",
@@ -49,7 +50,7 @@ export const franchiseFaqs = [
   {
     title: "What are the Monsoon Salon franchise models?",
     details:
-      "There are three models: Monsoon Salon (an affordable entry model with a trusted brand presence), Monsoon Pro Salon (a mid-range professional model) and Smart Salon / Pro Plus (a premium smart-salon model for metro and high-street locations).",
+      salonFormats.map(format => `${format.name}: ${format.description}`).join(" "),
   },
   {
     title: "What is the investment required for a Monsoon Salon franchise?",
@@ -64,7 +65,7 @@ export const franchiseFaqs = [
   {
     title: "How many Monsoon Salon locations are there?",
     details:
-      "Monsoon Salon has 111+ locations across India, with over 3,000 artists and technicians, and has served millions of customers.",
+      `Monsoon Salon has ${networkSummary}, operating through a ${companyInfo.network.businessModel} model.`,
   },
   {
     title: "Who can apply for a Monsoon Salon franchise?",
@@ -82,7 +83,7 @@ export const locationsFaqs = [
   {
     title: "In which states does Monsoon Salon operate?",
     details:
-      "Monsoon Salon operates in many states and union territories across India, including Delhi, Uttar Pradesh, Maharashtra, Tamil Nadu, West Bengal, Telangana, Rajasthan and more. The filter on this page lists every state with an outlet.",
+      `Monsoon Salon operates across ${companyInfo.network.cityCountDisplay} in India. Use the directory's state filter for currently listed locations; a current state or Union Territory total is not asserted.`,
   },
   {
     title: "Can I open a Monsoon Salon franchise in my city?",
@@ -98,14 +99,14 @@ export const locationsFaqs = [
 
 export const aboutFaqs = [
   {
-    title: "Who owns and operates Monsoon Salon?",
+    title: "Who founded Monsoon Salon and who is its CEO?",
     details:
-      "Monsoon Salon is owned and operated by The Professional Hair Salon & Spa (India) Pvt. Ltd., headquartered at Okhla Industrial Estate, New Delhi.",
+      `${companyInfo.founder.name} founded Monsoon Salon in ${companyInfo.foundedYear} and is its ${companyInfo.founder.designation}. Monsoon Salon operates a ${companyInfo.network.businessModel} model.`,
   },
   {
     title: "What is Monsoon Salon's growth plan?",
     details:
-      "Monsoon Salon is expanding across Indian cities and union territories with a plan to open 200 salons over the first two years of its current phase, followed by another 200 planned locations.",
+      "Monsoon Salon's business objectives include expansion in Tier 2, Tier 3 and Tier 4 markets, growth of Monsoon PRO and Pro Plus, stronger proprietary technology and professional beauty education.",
   },
   {
     title: "How does Monsoon Salon train its artists?",
@@ -115,6 +116,6 @@ export const aboutFaqs = [
   {
     title: "How can I contact Monsoon Salon?",
     details:
-      "Call +91 9315788084, email info@monsoonsalon.com or visit the head office at Plot No-31, Okhla Industrial Estate, Phase 3, New Delhi 110020.",
+      `Call ${companyInfo.contact.phone}, email ${companyInfo.contact.email} or visit the business address at ${companyInfo.headquarters.address}.`,
   },
 ];

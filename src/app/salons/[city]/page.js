@@ -1,9 +1,9 @@
+import { networkSummary, COMPANY_UPDATED_AT, COMPANY_UPDATED_DISPLAY } from "../../../data/companyInfo";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import FaqSection from "../../../components/FaqSection";
 import { CtaButton, DataTable, SectionTitle } from "../../../components/landing/LandingPage";
 import { buildMetadata, jsonLd, pageSchema, breadcrumbSchema, faqSchema, SITE_URL, ORG } from "../../../lib/seo";
-import { LAST_UPDATED, LAST_UPDATED_ISO } from "../../../lib/franchiseData";
 import { getSalons } from "../../../lib/api";
 import { groupByCity } from "../../../lib/cities";
 import {
@@ -83,7 +83,7 @@ export default async function Page({ params }) {
               ? { geo: { "@type": "GeoCoordinates", latitude: s.latitude, longitude: s.longitude } }
               : {}),
             openingHours: OPENING_HOURS_SCHEMA,
-            parentOrganization: { "@id": `${SITE_URL}/#organization` },
+            brand: { "@id": `${SITE_URL}/#organization` },
           },
         };
       }),
@@ -108,7 +108,7 @@ export default async function Page({ params }) {
             Best Salon in {city.name} – Monsoon Salon
           </h1>
           <p className="text-sm text-neutral-500 mt-3">
-            Last updated: <time dateTime={LAST_UPDATED_ISO}>{LAST_UPDATED}</time>
+            Last updated: <time dateTime={COMPANY_UPDATED_AT}>{COMPANY_UPDATED_DISPLAY}</time>
           </p>
 
           <p className="mt-6 text-lg md:text-xl text-neutral-700 bg-[#FFF5EB] rounded-2xl p-6">
@@ -116,7 +116,7 @@ export default async function Page({ params }) {
             beauty, makeup and nail services by trained artists.
           </p>
           <p className="mt-3 text-sm text-neutral-600">
-            Across India, Monsoon Salon has 111+ salons in 79 cities, including upcoming locations. The outlets
+            Across India, Monsoon Salon has {networkSummary}. The outlets
             currently listed for {city.name} are shown below.
           </p>
 

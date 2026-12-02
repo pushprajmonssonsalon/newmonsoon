@@ -1,3 +1,4 @@
+import { companyDescriptions } from "../data/companyInfo";
 import Home from "../screens/homepage/home";
 import { getBanners } from "../lib/api";
 import { buildMetadata, jsonLd, pageSchema, breadcrumbSchema, faqSchema } from "../lib/seo";
@@ -5,8 +6,7 @@ import FaqSection from "../components/FaqSection";
 import { homeFaqs } from "../screens/faqData";
 
 const title = "Monsoon Salon | India’s Leading Salon Franchise Chain";
-const description =
-  "Join Monsoon Salon – the best unisex salon franchise in India. Explore top salon brands, compare the top 10 salon franchises, and start your business today!";
+const description = companyDescriptions.short;
 
 export const metadata = buildMetadata({
   title,

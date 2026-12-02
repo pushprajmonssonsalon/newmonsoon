@@ -1,3 +1,5 @@
+import { companyInfo, companyDescriptions } from "../data/companyInfo";
+import { ProfileLinks } from "./company/ProfileLayout";
 import Image from "next/image";
 import LOCAL_IMAGES from "../screens/utils/localImages";
 import { Link, useNavigate } from "react-router-dom";
@@ -16,7 +18,7 @@ const Text = () => {
 
       <p className="relative z-2 font-normal text-gray-800 font-jaldi text-[0.89rem] xl:text-[20px] 2xl:text-[20px]  3xl:leading-8 py-1">
         Partner with Monsoon Salon today and turn your passion for beauty into a profitable, future-ready
-        <Link to="/salon-franchise"><strong className=""> Salon Franchise</strong></Link> business backed by expertise, trust, and rapid national growth. Benefit from a proven business model, comprehensive training, and continuous operational support designed for long-term success. Join a trusted brand that empowers entrepreneurs to grow confidently in India’s fast-expanding beauty and wellness industry.
+        <Link to="/franchise-enquiry"><strong className=""> Salon Franchise</strong></Link> business backed by expertise, trust, and rapid national growth. Benefit from a proven business model, comprehensive training, and continuous operational support designed for long-term success. Join a trusted brand that empowers entrepreneurs to grow confidently in India’s fast-expanding beauty and wellness industry.
       </p>
     </>
   )
@@ -49,9 +51,10 @@ const Header = () => {
             Best Salon Franchise in India
           </h1>
           <p className="relative  font-normal text-gray-800 font-jaldi text-[0.89rem] xl:text-[20px] 2xl:text-[20px]  3xl:leading-8 py-1">
-            Monsoon Salon is a rising brand catering to clients who seek world-class talent with global expertise. We are dedicated to enhancing our artists’ skills through advanced education, ensuring they provide top-tier service every day. Over the next three to five years, we have a well-defined plan focused on professional training to elevate our team. In the initial phase, Monsoon will strategically establish its presence in 77 cities and 5 Union Territories. Our goal is to open 200 salons in the first two years, with another 200 locations planned for the following two years. Our strong infrastructure will support this expansion and drive our success. Ready to invest in a booming industry?
+            {companyDescriptions.short} {companyDescriptions.business}
 
           </p>
+          <ProfileLinks />
           {/* <div className="absolute -z-1  top-0 left-0 right-0 bottom-0 h-full w-full flex items-center justify-center">
 
             <img src={LOCAL_IMAGES.phool2} className="h-[80%] relative z-0 aspect-square" />
@@ -94,10 +97,10 @@ const Header = () => {
           {/* Statistics Cards */}
           <div className="text-center">
             <div className="text-2xl sm:text-4xl font-display font-bold text-gray-900 mb-1">
-              <AnimatedNumber value="111" suffix="+" duration={2000} />
+              <AnimatedNumber value={companyInfo.network.salonCount} suffix="+" duration={2000} />
 
             </div>
-            <div className="text-xs sm:text-sm text-gray-600 font-body">Locations in 79 Cities</div>
+            <div className="text-xs sm:text-sm text-gray-600 font-body">Salons across {companyInfo.network.cityCountDisplay}</div>
           </div>
           <div className="text-center">
             <div className="text-2xl sm:text-4xl font-display font-bold text-gray-900 mb-1">
@@ -108,10 +111,10 @@ const Header = () => {
           </div>
           <div className="text-center">
             <div className="text-2xl sm:text-4xl font-display font-bold text-gray-900 mb-1">
-              <AnimatedNumber value="10" suffix="+" duration={2000} />
+              {companyInfo.foundedYear}
 
             </div>
-            <div className="text-xs sm:text-sm text-gray-600 font-body">Years of Excellence</div>
+            <div className="text-xs sm:text-sm text-gray-600 font-body">Established</div>
           </div>
         </div>
 

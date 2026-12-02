@@ -1,6 +1,8 @@
 import Link from "next/link";
 import FaqSection from "../FaqSection";
 import { LAST_UPDATED, LAST_UPDATED_ISO } from "../../lib/franchiseData";
+import { ProfileLinks } from "../company/ProfileLayout";
+import { technologyDescription } from "../../data/companyInfo";
 
 export const ENQUIRY_HREF = "/franchise-enquiry#firstName";
 
@@ -83,6 +85,11 @@ export default function LandingPage({
           {table && <div className="mt-8">{table}</div>}
 
           <div className="mt-10 space-y-10">{children}</div>
+          <div className="mt-10">
+            <h2 className="text-2xl font-semibold text-neutral-800 mb-4">Technology-enabled franchise support</h2>
+            <p className="text-neutral-600 leading-relaxed">{technologyDescription}</p>
+            <ProfileLinks />
+          </div>
 
           <p className="mt-10 text-neutral-600">
             Want the full picture? See{" "}

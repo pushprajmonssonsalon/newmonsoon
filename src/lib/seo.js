@@ -1,28 +1,19 @@
+import { companyInfo, companyDescriptions, associatedBrands } from "../data/companyInfo";
+
 // Canonical host is www. Override with NEXT_PUBLIC_SITE_URL only for staging; no trailing slash.
 export const SITE_URL = (
-  process.env.NEXT_PUBLIC_SITE_URL || "https://www.monsoonsalon.com"
+  process.env.NEXT_PUBLIC_SITE_URL || companyInfo.website
 ).replace(/\/+$/, "");
 export const DEFAULT_OG_IMAGE = `${SITE_URL}/logo1024.png`;
 
 export const ORG = {
-  name: "Monsoon Salon",
-  legalName: "The Professional Hair Salon & Spa (India) Pvt. Ltd.",
-  phone: "+91-9315788084",
-  email: "info@monsoonsalon.com",
-  address: {
-    streetAddress: "Plot No-31 Okhla Industrial Estate, Phase 3",
-    addressLocality: "South Delhi",
-    addressRegion: "Delhi",
-    postalCode: "110020",
-    addressCountry: "IN",
-  },
-  sameAs: [
-    "https://www.instagram.com/monsoonsalon/",
-    "https://www.facebook.com/monsoonsalon/",
-    "https://www.youtube.com/user/monsoonsalon",
-    "https://twitter.com/monsoonsalon",
-    "https://in.pinterest.com/monsoonsalon/",
-  ],
+  name: companyInfo.brandName,
+  // Used only for existing legal disclosures, not as a verified brand legalName in JSON-LD.
+  legalName: companyInfo.legalDisclosureName,
+  phone: companyInfo.contact.phone,
+  email: companyInfo.contact.email,
+  address: companyInfo.headquarters.postalAddress,
+  sameAs: Object.values(companyInfo.socialProfiles),
 };
 
 // Builds the same title/description/canonical/OG/Twitter set every page used to declare via <Helmet>.
@@ -66,7 +57,7 @@ export function buildMetadata({
 export function jsonLd(data) {
   return {
     type: "application/ld+json",
-    dangerouslySetInnerHTML: { __html: JSON.stringify(data) },
+    dangerouslySetInnerHTML: { __html: JSON.stringify(data).replace(/</g, "\\u003c") },
   };
 }
 
@@ -77,7 +68,9 @@ export const organizationSchema = () => ({
   "@type": "Organization",
   "@id": `${SITE_URL}/#organization`,
   name: ORG.name,
-  legalName: ORG.legalName,
+  description: companyDescriptions.short,
+  foundingDate: String(companyInfo.foundedYear),
+  founder: { "@id": `${SITE_URL}${companyInfo.founder.profileUrl}#person` },
   url: `${SITE_URL}/`,
   logo: `${SITE_URL}/logo1024.png`,
   email: ORG.email,
@@ -95,6 +88,28 @@ export const organizationSchema = () => ({
   ],
   sameAs: ORG.sameAs,
 });
+
+export const founderSchema = () => ({
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": `${SITE_URL}${companyInfo.founder.profileUrl}#person`,
+  name: companyInfo.founder.name,
+  url: `${SITE_URL}${companyInfo.founder.profileUrl}`,
+  jobTitle: companyInfo.founder.designation,
+  description: companyDescriptions.founder,
+  worksFor: { "@id": `${SITE_URL}/#organization` },
+  alumniOf: { "@type": "CollegeOrUniversity", name: companyInfo.founder.education },
+  sameAs: [companyInfo.founder.linkedin],
+  ...(companyInfo.founder.portrait ? { image: `${SITE_URL}${companyInfo.founder.portrait}` } : {}),
+});
+
+export const associatedBrandSchemas = () => associatedBrands.map(brand => ({
+  "@type": "Brand",
+  "@id": `${SITE_URL}${companyInfo.profileUrl}#${brand.id}`,
+  name: brand.name,
+  description: brand.description,
+  ...(brand.positioning ? { slogan: brand.positioning } : {}),
+}));
 
 export const websiteSchema = () => ({
   "@context": "https://schema.org",

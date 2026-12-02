@@ -1,3 +1,4 @@
+import { companyInfo, networkSummary, COMPANY_UPDATED_AT, COMPANY_UPDATED_DISPLAY } from "../data/companyInfo";
 // Shared copy for the franchise landing pages (/franchise/cost,
 // /best-salon-franchise-in-india, /affordable-salon-franchise).
 //
@@ -5,8 +6,8 @@
 // figure used anywhere (pages, FAQs, schema) is INVESTMENT_BAND.
 
 export const INVESTMENT_BAND = "about ₹15 lakh to ₹3 crore";
-export const LAST_UPDATED = "October 2026";
-export const LAST_UPDATED_ISO = "2026-10";
+export const LAST_UPDATED = COMPANY_UPDATED_DISPLAY;
+export const LAST_UPDATED_ISO = COMPANY_UPDATED_AT;
 
 // TODO: confirm these splits (and the area column) against the bands in the
 // franchise enquiry form before relying on them.
@@ -35,8 +36,8 @@ export const COMPETITORS = [
 
 export const MONSOON_ROW = {
   name: "Monsoon Salon",
-  locations: "111+",
-  years: "10+",
+  locations: companyInfo.network.salonCountDisplay,
+  years: `Since ${companyInfo.foundedYear}`,
   investment: INVESTMENT_BAND.replace("about ", "About "),
   support: "Training, setup, marketing and operations support",
 };
@@ -66,7 +67,7 @@ export const costFaqs = [
 export const bestFaqs = [
   {
     title: "Which is the best salon franchise in India?",
-    details: `The best salon franchise depends on your budget, city and goals. Monsoon Salon is a strong option with 111+ locations, 79 cities, 10+ years of operation and full training, setup, marketing and operations support, starting from ${INVESTMENT_BAND.split(" to ")[0]}.`,
+    details: `The best salon franchise depends on your budget, city and goals. Monsoon Salon is a strong option with ${networkSummary}, founded in ${companyInfo.foundedYear} and full training, setup, marketing and operations support, starting from ${INVESTMENT_BAND.split(" to ")[0]}.`,
   },
   {
     title: "What is the investment for a salon franchise in India?",

@@ -1,5 +1,7 @@
 "use client";
+import { companyInfo, companyDescriptions, networkSummary } from "../../data/companyInfo";
 import "./Aboutus.css";
+import { ProfileLinks } from "../../components/company/ProfileLayout";
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
 import Slider from "react-slick";
@@ -135,17 +137,8 @@ const About = () => {
                     Monsoon Salon: Where Global Expertise Meets Local Passion
                   </h2>
                 </div>
-                <p className="text-md sm:text-lg text-gray-600 leading-relaxed">
-                  At <strong>Monsoon Salon</strong>, we are more than just a
-                  salon—we are a movement redefining beauty and hairdressing in
-                  India. Born as a young, dynamic brand, we cater to the refined
-                  consumer seeking{" "}
-                  <strong>international-level experiences</strong> delivered by
-                  exceptional talent. Our team is on a constant journey of
-                  growth, skill development, and refinement, ensuring we bring
-                  you not just what you ask for, but what you truly
-                  need—empowered by education and expertise.
-                </p>
+                <p className="text-md sm:text-lg text-gray-600 leading-relaxed">{companyDescriptions.short} {companyDescriptions.business}</p>
+                <ProfileLinks />
               </div>
             </section>
 
@@ -211,40 +204,34 @@ const About = () => {
                 <p className="text-lg text-gray-700 leading-relaxed mb-6">
                   With{" "}
                   <strong>
-                    over 111+ salons across 79 cities and 4 Union Territories
+                    {networkSummary}
                   </strong>
-                  , Monsoon Salon is already a well-established name with
-                  ambitious plans for the future. Over the next 3-5 years, we
-                  are set to{" "}
-                  <strong>
-                    expand strategically with precision and finesse.
-                  </strong>
+                  , Monsoon Salon is focused on expanding access to organised beauty and wellness services in Tier 2, Tier 3 and Tier 4 markets.
                 </p>
 
                 <div className="grid md:grid-cols-3 gap-6 mt-8">
                   <div className="bg-white rounded-xl p-6 shadow-md text-center">
                     <div className="text-3xl font-bold text-green-600 mb-2">
-                      Phase 1
+                      Franchise-led
                     </div>
                     <p className="text-gray-600">
-                      Solidify presence as market leaders across key cities in
-                      India
+                      Expand access in Tier 2, Tier 3 and Tier 4 markets
                     </p>
                   </div>
                   <div className="bg-white rounded-xl p-6 shadow-md text-center">
                     <div className="text-3xl font-bold text-blue-600 mb-2">
-                      30+
+                      Technology
                     </div>
                     <p className="text-gray-600">
-                      New salons within three years
+                      Proprietary ERP and franchise management systems
                     </p>
                   </div>
                   <div className="bg-white rounded-xl p-6 shadow-md text-center">
                     <div className="text-3xl font-bold text-purple-600 mb-2">
-                      50+
+                      Training
                     </div>
                     <p className="text-gray-600">
-                      Additional locations in the following two years
+                      Professional education and skill development
                     </p>
                   </div>
                 </div>
@@ -270,7 +257,7 @@ const About = () => {
                   While Monsoon Salon has made its mark across metropolitan
                   cities, our real triumph lies in creating access to{" "}
                   <strong>
-                    premium beauty services in emerging Tier 2 and Tier 3
+                    premium beauty services in emerging Tier 2, Tier 3 and Tier 4
                     markets
                   </strong>
                   . Cities like Indore, Bhopal, Lucknow, Ludhiana, Jalandhar,
@@ -301,20 +288,10 @@ const About = () => {
                   </h2>
                 </div>
                 <p className="text-lg text-gray-700 leading-relaxed mb-6">
-                  While India continues to be our primary market, Monsoon
-                  Salon's vision doesn't stop at national borders. With a
-                  franchise model that has proven successful in diverse Indian
-                  markets, we are now setting our sights on international
-                  waters.
+                  International business development is part of the leadership team&apos;s responsibilities and business objectives. Expansion plans are distinct from the current network in India.
                 </p>
                 <p className="text-lg text-gray-700 leading-relaxed">
-                  Countries with a strong South Asian presence—such as the UAE,
-                  Nepal, Bhutan are ideal launchpads for our global journey.{" "}
-                  <strong>
-                    This is not just an expansion; it's a cultural export
-                  </strong>
-                  —of Indian hospitality, beauty expertise, and entrepreneurial
-                  vision.
+                  The company aims to develop a nationally recognised Indian beauty and wellness platform, supported by professional expertise, training and technology.
                 </p>
               </div>
             </section>
@@ -355,8 +332,7 @@ const About = () => {
                   Monsoon Salon's journey so far has been one of agility,
                   innovation, and deep customer connection. But what truly sets
                   us apart is our ability to scale while maintaining a
-                  boutique-like attention to detail. Our vision for the next
-                  five years is crystal clear:{" "}
+                  boutique-like attention to detail. Our business vision is clear:{" "}
                   <strong>
                     to democratize high-quality salon services across India and
                     beyond.

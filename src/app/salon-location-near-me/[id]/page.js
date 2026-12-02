@@ -46,7 +46,7 @@ export default async function Page({ params }) {
       telephone: seo.phone ? `+91-${seo.phone}` : "+91-9315788084",
       openingHours: OPENING_HOURS_SCHEMA,
       areaServed: seo.city || seo.state,
-      parentOrganization: { "@id": `${SITE_URL}/#organization` },
+      brand: { "@id": `${SITE_URL}/#organization` },
     },
     {
       "@context": "https://schema.org",
