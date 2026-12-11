@@ -1,6 +1,7 @@
 // FAQ copy for the AEO/FAQPage sections. Edit answers here - the on-page
 // accordion and the FAQPage JSON-LD are both generated from these lists.
 import { SHOW_AESTHETICS } from "../lib/features";
+import { aestheticsDescription } from "./aesthetics/data";
 import { companyInfo, companyDescriptions, networkSummary, salonFormats } from "../data/companyInfo";
 
 export const homeFaqs = [
@@ -35,7 +36,7 @@ export const homeFaqs = [
         {
           title: "Does Monsoon Salon offer aesthetic and skin treatments?",
           details:
-            "Yes. The Aesthetics section covers laser hair reduction, laser skin treatments, skin rejuvenation and tightening, non-surgical skin lifting, HydraFacial, body contouring, skin analysis and RF skin firming.",
+            aestheticsDescription,
         },
       ]
     : []),

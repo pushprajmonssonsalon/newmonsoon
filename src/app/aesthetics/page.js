@@ -1,27 +1,17 @@
 import { notFound } from "next/navigation";
 import { SHOW_AESTHETICS } from "../../lib/features";
 import Aesthetics from "../../screens/aesthetics";
-import { buildMetadata, jsonLd, SITE_URL, pageSchema, breadcrumbSchema } from "../../lib/seo";
-import { aestheticFaqs, aestheticServices } from "../../screens/aesthetics/data";
+import { buildMetadata, jsonLd, SITE_URL, pageSchema, breadcrumbSchema, faqSchema } from "../../lib/seo";
+import { aestheticServices, aestheticsDescription, aestheticFaqs } from "../../screens/aesthetics/data";
 
 export const metadata = buildMetadata({
   title: "Aesthetics & Advanced Skin Treatments | Monsoon Salon",
-  description:
-    "Advanced aesthetic treatments at Monsoon Salon - laser hair reduction, HydraFacial, HIFU, skin rejuvenation and more.",
+  description: aestheticsDescription,
   path: "/aesthetics",
 });
 
 export default function Page() {
   if (!SHOW_AESTHETICS) notFound();
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: aestheticFaqs.map((f) => ({
-      "@type": "Question",
-      name: f.title,
-      acceptedAnswer: { "@type": "Answer", text: f.details },
-    })),
-  };
   const listSchema = {
     "@context": "https://schema.org",
     "@type": "ItemList",
@@ -37,8 +27,8 @@ export default function Page() {
     <>
       <script {...jsonLd(pageSchema({ type: "CollectionPage", name: "Aesthetics & Advanced Skin Treatments | Monsoon Salon", description: metadata.description, path: "/aesthetics" }))} />
       <script {...jsonLd(breadcrumbSchema([["Home", "/"], ["Aesthetics", "/aesthetics"]]))} />
-      <script {...jsonLd(faqSchema)} />
       <script {...jsonLd(listSchema)} />
+      <script {...jsonLd(faqSchema(aestheticFaqs))} />
       <Aesthetics />
     </>
   );

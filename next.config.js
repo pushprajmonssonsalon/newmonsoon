@@ -1,4 +1,5 @@
 const path = require("path");
+const aestheticRedirects = require("./src/screens/aesthetics/redirects.json");
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {
@@ -36,6 +37,11 @@ const nextConfig = {
   },
   async redirects() {
     return [
+      ...Object.entries(aestheticRedirects).map(([source, target]) => ({
+        source: `/aesthetics/${source}`,
+        destination: target ? `/aesthetics/${target}` : "/aesthetics",
+        permanent: true,
+      })),
       // Canonical host is www: send the bare domain there with the same path + query (301).
       {
         source: "/:path*",

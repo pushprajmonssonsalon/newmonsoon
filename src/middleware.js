@@ -49,19 +49,19 @@ const CITY_ALIASES = {
 // /services/* keyword -> Aesthetics page (first match wins). Anything else (hair, nails, bridal, makeup...) -> home.
 const SERVICE_RULES = [
   [/laser.*hair|hair.*(laser|reduction|removal)/, "laser-hair-reduction"],
-  [/laser|pigment|tattoo|mole|acne-scar/, "laser-skin-treatments"],
-  [/hifu|lifting|lift/, "non-surgical-skin-lifting"],
-  [/tighten|firming/, "skin-tightening-and-firming"],
+  [/laser|pigment|tattoo|mole|acne-scar/, "skin-rejuvenation"],
+  [/hifu|lifting|lift/, "face-sculpting-and-tightening"],
+  [/tighten|firming/, "texture-refinement-and-skin-tightening"],
   [
     /rejuvenat|anti-?ag|wrinkle|rf-|radio-?frequency/,
-    "skin-rejuvenation-and-tightening",
+    "texture-refinement-and-skin-tightening",
   ],
   [
     /facial|hydra|cleanup|clean-up|skin-?care|skin-?polish/,
-    "advanced-facial-treatments",
+    "deep-hydration-and-radiance",
   ],
-  [/body|fat|slim|sculpt|weight/, "body-sculpting-and-fat-reduction"],
-  [/skin-?analysis|assessment/, "skin-analysis-and-assessment"],
+  [/body|fat|slim|sculpt|weight/, "non-surgical-body-contouring"],
+  [/skin-?analysis|assessment/, ""],
 ];
 
 // Probe / scanner paths that must answer a real 404 straight away (no redirect first).
@@ -139,7 +139,7 @@ export async function middleware(req) {
     const rule = SHOW_AESTHETICS
       ? SERVICE_RULES.find(([re]) => re.test(lower.slice("/services".length)))
       : null;
-    return go(rule ? `/aesthetics/${rule[1]}` : "/");
+    return go(rule ? (rule[1] ? `/aesthetics/${rule[1]}` : "/aesthetics") : "/");
   }
 
   // Everything else: keep Next's old behaviour of dropping a trailing slash (308), without a chain.

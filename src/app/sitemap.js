@@ -1,5 +1,5 @@
 import { getSalons } from "../lib/api";
-import { aestheticServices } from "../screens/aesthetics/data";
+import { aestheticServices, AESTHETICS_UPDATED_AT } from "../screens/aesthetics/data";
 import { SHOW_AESTHETICS } from "../lib/features";
 import { groupByCity } from "../lib/cities";
 import { SITE_URL } from "../lib/seo";
@@ -31,11 +31,12 @@ export default async function sitemap() {
     ["/gallery", 0.6, "monthly"],
     ["/media", 0.6, "monthly"],
     ["/privacypolicy", 0.3, "yearly"],
-  ].map(([path, priority, changeFrequency]) => ({ url: `${SITE_URL}${path}`, ...(changedPaths.has(path) ? { lastModified: COMPANY_UPDATED_AT } : {}), changeFrequency, priority }));
+  ].map(([path, priority, changeFrequency]) => ({ url: `${SITE_URL}${path}`, ...(path === "/aesthetics" ? { lastModified: AESTHETICS_UPDATED_AT } : changedPaths.has(path) ? { lastModified: COMPANY_UPDATED_AT } : {}), changeFrequency, priority }));
 
   const services = SHOW_AESTHETICS
     ? aestheticServices.map((s) => ({
         url: `${SITE_URL}/aesthetics/${s.slug}`,
+        lastModified: AESTHETICS_UPDATED_AT,
         changeFrequency: "monthly",
         priority: 0.7,
       }))

@@ -1,0 +1,48 @@
+.page { max-width: 100vw; overflow-x: clip; }
+:global(html):has(.page) { scroll-behavior: smooth; }
+.page [data-reveal-pending] { opacity: 0; }
+.page [id] { scroll-margin-top: 100px; }
+.page a:focus-visible, .page summary:focus-visible { outline: 2px solid #b45309; outline-offset: 4px; }
+.card { min-width: 0; display: flex; flex-direction: column; transition: transform 350ms ease, box-shadow 350ms ease; }
+.card img { transition: transform 800ms cubic-bezier(.25,.46,.45,.94); }
+.cardArrow { display: inline-block; margin-left: 3px; transition: transform 350ms ease; }
+.textLink { text-decoration: none; background: linear-gradient(currentColor, currentColor) left bottom / 0 1px no-repeat; padding-bottom: 3px; transition: background-size 300ms ease; }
+.textLink:hover, .textLink:focus-visible { background-size: 100% 1px; }
+.tab { transition: color 200ms ease, background-color 200ms ease, box-shadow 200ms ease, transform 200ms ease; }
+.tab:hover { box-shadow: 0 3px 12px #00000012; transform: translateY(-2px); }
+.question { transition: border-color 180ms ease, box-shadow 180ms ease; }
+.question:hover, .question[open] { border-color: #b45309; box-shadow: 0 5px 20px #8f722914; }
+.question summary { list-style: none; }
+.question summary::-webkit-details-marker { display: none; }
+.question summary svg { flex-shrink: 0; transition: transform 200ms ease; }
+.question[open]:not([data-closing="true"]) summary svg { transform: rotate(180deg); }
+.faqQuestion { border: 1px solid transparent; }
+.faqIcon { position: relative; display: inline-block; width: 24px; height: 24px; flex-shrink: 0; color: #b45309; }
+.faqIcon span { position: absolute; left: 4px; top: 11px; width: 16px; height: 2px; background: currentColor; border-radius: 1px; transition: transform 300ms ease; }
+.faqIcon span:last-child { transform: rotate(90deg); }
+.question[open]:not([data-closing="true"]) .faqIcon span:last-child { transform: rotate(0deg); }
+.intro > * { animation: aestheticEntrance 900ms cubic-bezier(.25,.46,.45,.94) backwards; }
+.intro > :nth-child(2) { animation-delay: 100ms; }
+.intro > :nth-child(3) { animation-delay: 200ms; }
+.intro > :nth-child(4) { animation-delay: 300ms; }
+.intro > h1 { animation-name: aestheticHeroEntrance; animation-delay: 0ms; }
+.imageFrame { overflow: hidden; }
+.imageFrame img { transition: transform 900ms cubic-bezier(.25,.46,.45,.94); }
+.infoCard { transition: transform 300ms ease, box-shadow 300ms ease; }
+.cta { transition: transform 250ms ease, background-color 250ms ease, box-shadow 250ms ease; }
+.cta:hover, .cta:focus-visible { transform: translateY(-2px); box-shadow: 0 6px 18px #8f722930; }
+@media (hover: hover) {
+  .card:hover, .card:focus-visible { transform: translateY(-7px); }
+  .card:hover img, .card:focus-visible img { transform: scale(1.065); }
+  .card:hover .cardArrow, .card:focus-visible .cardArrow { transform: translateX(6px); }
+  .imageFrame:hover img { transform: scale(1.035); }
+  .infoCard:hover { transform: translateY(-3px); box-shadow: 0 8px 22px #8f722914; }
+}
+@keyframes aestheticEntrance { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes aestheticHeroEntrance { from { transform: translateY(12px); } to { transform: translateY(0); } }
+@media (prefers-reduced-motion: reduce) {
+  :global(html):has(.page) { scroll-behavior: auto; }
+  .page *, .page *::before, .page *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+  .page [data-reveal-pending] { opacity: 1; transform: none; }
+  .card:hover, .card:focus-visible, .card:hover img, .card:focus-visible img, .card:hover .cardArrow, .imageFrame:hover img, .infoCard:hover, .tab:hover, .cta:hover { transform: none; }
+}

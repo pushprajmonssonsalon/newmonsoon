@@ -1,0 +1,399 @@
+[
+  {
+    "category": "LASER HAIR REDUCTION",
+    "machine": "LASER X PRO",
+    "slug": "laser-hair-reduction",
+    "sourceRange": [
+      1,
+      13
+    ],
+    "imageKey": "diode",
+    "intro": "Monsoon’s advance Laser X PRO is non-invasive procedure that uses concentrated light energy to target melanin in hair follicles and inhibit future hair growth .",
+    "howItWorks": [
+      "Monsoon Laser Hair reduction uses advanced quadruple wavelength technology ( 755 nm + 808 nm + 1064nm+ 904 nm )to target different hair types and depth."
+    ],
+    "description": "Monsoon’s advance Laser X PRO is non-invasive procedure that uses concentrated light energy to target melanin in hair follicles and inhibit future hair growth .Monsoon Laser Hair reduction uses advanced quadruple wavelength technology ( 755 nm + 808 nm + 1064nm+ 904 nm )to target different hair types and depth.",
+    "facts": [
+      "Sessions required – minimum 6-8",
+      "Interval – 21 days"
+    ],
+    "sections": [
+      {
+        "title": "WHY CHOOSE MOONSOON’S ADVANCE LASER HAIR REDUCTION ?",
+        "items": [
+          "Painfree ice cool technology",
+          "Zero downtime",
+          "Fast, convenient and gentle treatments",
+          "Suitable on all skin types",
+          "No irritation, infected skin or ingrown hairs",
+          "Suitable for large and small treatment areas",
+          "Can treat nearly any area on the face and body"
+        ]
+      }
+    ],
+    "variants": []
+  },
+  {
+    "category": "DEEP HYDRATION & RADIANCE",
+    "machine": "HYDRALUXE",
+    "slug": "deep-hydration-and-radiance",
+    "sourceRange": [
+      14,
+      31
+    ],
+    "imageKey": "hydra",
+    "intro": "Helps with skin rejuvenation , hydration and detoxification",
+    "howItWorks": [
+      "MONSOON ‘s patent HydraLUXE treatment uses advanced vortex technology to cleanse, exfoliate, extract impurities, and infuse hydrating medi serums with no downtime ."
+    ],
+    "description": "MONSOON ‘s patent HydraLUXE treatment uses advanced vortex technology to cleanse, exfoliate, extract impurities, and infuse hydrating medi serums with no downtime . Helps with skin rejuvenation , hydration and detoxification",
+    "factsHeading": "What all I need to know ?",
+    "facts": [
+      "Sessions required – 4-5",
+      "Interval- 2-3 weeks",
+      "Zero downtime",
+      "Instant results",
+      "Treatment time -45 -60 mins"
+    ],
+    "sections": [
+      {
+        "title": "WHY CHOOSE HYDRALUXE ?",
+        "items": [
+          "Vortex infusion technology",
+          "Vacuum assisted extraction",
+          "Antioxidant & peptide infusion",
+          "Deep skin hydration"
+        ]
+      }
+    ],
+    "variantsIntro": "specifically designed according to your skin concerns.",
+    "variants": [
+      {
+        "name": "HYDRALUXE PRO",
+        "description": "cleansing ,hydration & glow"
+      },
+      {
+        "name": "HYDRALUXE SEN",
+        "description": "redness ,sensitive skin concerns"
+      },
+      {
+        "name": "HYDRALUXE CLEANSE",
+        "description": "OILY ,acne prone skin"
+      }
+    ]
+  },
+  {
+    "category": "TEXTURE REFINEMENT & SKIN TIGHTENING",
+    "machine": "MICROLIFT PRO",
+    "slug": "texture-refinement-and-skin-tightening",
+    "sourceRange": [
+      32,
+      45
+    ],
+    "imageKey": "mnrf",
+    "intro": "MONSOON’S MICROLIFT PRO is a cosmetic procedure that combines two innovative technologies: micro needling and radiofrequency (RF) energy.",
+    "howItWorks": [
+      "Monsoon’s advanced MNRF treatment involves the use of a device equipped with fine needles that create tiny punctures or micro-injuries in the skin. These micro-injuries stimulates skin's natural healing process, leading to the production of collagen and elastin, which are essential for maintaining skin firmness, elasticity, and texture."
+    ],
+    "description": "MONSOON’S MICROLIFT PRO is a cosmetic procedure that combines two innovative technologies: micro needling and radiofrequency (RF) energy. Monsoon’s advanced MNRF treatment involves the use of a device equipped with fine needles that create tiny punctures or micro-injuries in the skin. These micro-injuries stimulates skin's natural healing process, leading to the production of collagen and elastin, which are essential for maintaining skin firmness, elasticity, and texture.",
+    "factsHeading": "What all I need to know ?",
+    "facts": [
+      "Sessions required – 4-5 ( depending upon individual skin concerns",
+      "Interval- 4 weeks",
+      "Minimal downtime",
+      "Treatment time -45 -60 mins"
+    ],
+    "sections": [
+      {
+        "title": "What Skin Concerns Can It Address ?",
+        "items": [
+          "wrinkles,",
+          "fine lines",
+          ", acne scars,",
+          "uneven skin tone."
+        ]
+      }
+    ],
+    "variants": []
+  },
+  {
+    "category": "FACE SCULPTING & TIGHTENING",
+    "machine": "LUMILIFT",
+    "slug": "face-sculpting-and-tightening",
+    "sourceRange": [
+      46,
+      60
+    ],
+    "imageKey": "hifu",
+    "intro": "Monsoon ‘s LUMILIFT treatment uses focused ultrasonic energy to penetrate deep into the skin’s layers and create tiny thermal coagulation points.",
+    "howItWorks": [
+      "This stimulates the body’s natural healing response and increases collagen production, resulting in skin tightening and rejuvenation."
+    ],
+    "description": "Monsoon ‘s LUMILIFT treatment uses focused ultrasonic energy to penetrate deep into the skin’s layers and create tiny thermal coagulation points. This stimulates the body’s natural healing response and increases collagen production, resulting in skin tightening and rejuvenation.",
+    "facts": [
+      "Sessions required – 1 session",
+      "Interval : 6 months",
+      "Zero downtime",
+      "Treatment duration -60-90 mins"
+    ],
+    "sections": [
+      {
+        "title": "What Skin Concerns Can It Address ?",
+        "items": [
+          "wrinkles & Fine lines",
+          "sagging skin",
+          "double chin & body contouring"
+        ]
+      },
+      {
+        "title": "WHY CHOOSE LUMILIFT ?",
+        "items": [
+          "Non invasive",
+          "Safe ,US/FDA approved"
+        ]
+      }
+    ],
+    "variants": []
+  },
+  {
+    "category": "SKIN REJUVENATION",
+    "machine": "PICO GENESIS SKIN REVITILIZATION",
+    "slug": "skin-rejuvenation",
+    "sourceRange": [
+      61,
+      75
+    ],
+    "imageKey": "qSwitch",
+    "intro": "Monsoon’s PICO GENESIS SKIN REVITILIZATION is an advanced non-surgical treatment used to enhance skin tone by using laser energy.",
+    "howItWorks": [
+      "The procedure targets excess melanin, which is responsible for hyperpigmentation and Improves skin brightness without damaging the uppermost layer of the skin."
+    ],
+    "description": "Monsoon’s PICO GENESIS SKIN REVITILIZATION is an advanced non-surgical treatment used to enhance skin tone by using laser energy. The procedure targets excess melanin, which is responsible for hyperpigmentation and Improves skin brightness without damaging the uppermost layer of the skin.",
+    "facts": [
+      "Painless",
+      "Safe & effective",
+      "Minimal to zero downtime",
+      "Sessions required – 4-5 , depending upon individual skin concerns",
+      "Interval- 2-3 weeks",
+      "Treatment duration -20-30 mins"
+    ],
+    "sections": [
+      {
+        "title": "What Skin Concerns Can It Address ?",
+        "items": [
+          "tan,",
+          "uneven tone,",
+          "freckles,",
+          "melasma,",
+          "dark spots."
+        ]
+      }
+    ],
+    "variants": []
+  },
+  {
+    "category": "NON SURGICAL BODY CONTOURING",
+    "machine": "Contour X",
+    "slug": "non-surgical-body-contouring",
+    "sourceRange": [
+      76,
+      88
+    ],
+    "imageKey": "body",
+    "intro": "Results timeline: Results can be seen after a few weeks, with fuller results showing up over 2 to 6 months.",
+    "howItWorks": [
+      "Monsoon’s Contour X is a nonsurgical ,non invasive fat loss treatment uses cryolipolysis technology that uses controlled cold temperatures to target and break down stubborn fat pockets beneath the skin."
+    ],
+    "description": "Monsoon’s Contour X is a nonsurgical ,non invasive fat loss treatment uses cryolipolysis technology that uses controlled cold temperatures to target and break down stubborn fat pockets beneath the skin.",
+    "factsHeading": "WHAT ALL I NEED TO KNOW ?",
+    "facts": [
+      "Painless",
+      "Safe & effective",
+      "Minimal to zero downtime",
+      "Treatment time : 35 to 60 minutes per area",
+      "Sessions reqd. : 1 to 3 cryolipolysis sessions per area",
+      "Interval : 6 to 8 weeks"
+    ],
+    "sections": [
+      {
+        "title": "What all Concerns Can It Address",
+        "items": [
+          "CELLULITE AND FAT OVER Abdomen, flanks (love handles), thighs, upper arms, and under the chin"
+        ]
+      }
+    ],
+    "variants": []
+  },
+  {
+    "category": "LED light SKIN REJUVENATION",
+    "machine": "DERMALUXE LED",
+    "slug": "led-light-skin-rejuvenation",
+    "sourceRange": [
+      89,
+      96
+    ],
+    "imageKey": "rf",
+    "imagePosition": "50% 65%",
+    "intro": "Monsoon’s DERMALUXE LED treatment rejuvenates facial skin with healing energy.",
+    "howItWorks": [
+      "The LED mask works by emitting light wavelengths that stimulate fibroblasts within the skin. Damaged tissue is restored as the LED light stimulates a healing response deep within the skin and improves blood circulation. It can address multiple skin concerns and restore a youthful, radiant glow without requiring any downtime."
+    ],
+    "description": "Monsoon’s DERMALUXE LED treatment rejuvenates facial skin with healing energy. The LED mask works by emitting light wavelengths that stimulate fibroblasts within the skin. Damaged tissue is restored as the LED light stimulates a healing response deep within the skin and improves blood circulation. It can address multiple skin concerns and restore a youthful, radiant glow without requiring any downtime.",
+    "facts": [],
+    "sections": [
+      {
+        "title": "What Skin Concerns Can It Address ?",
+        "items": [
+          "Redness",
+          "Dark spots/hyperpigmentation",
+          "Acne",
+          "Oily Skin"
+        ]
+      }
+    ],
+    "variants": []
+  },
+  {
+    "category": "SKIN EXFOLIATION & REJUVENATION",
+    "machine": "DERMAPEEL PRO",
+    "slug": "skin-exfoliation-and-rejuvenation",
+    "sourceRange": [
+      97,
+      123
+    ],
+    "imageKey": "qSwitch",
+    "intro": "MONSOON’S PEEL PRO uses carefully selected exfoliating acids to remove dead skin cells and encourage skin renewal.",
+    "howItWorks": [
+      "By promoting controlled exfoliation, chemical peels help improve skin clarity, texture and overall appearance, leaving your complexion looking fresher, smoother and more luminous."
+    ],
+    "description": "MONSOON’S PEEL PRO uses carefully selected exfoliating acids to remove dead skin cells and encourage skin renewal. By promoting controlled exfoliation, chemical peels help improve skin clarity, texture and overall appearance, leaving your complexion looking fresher, smoother and more luminous.",
+    "factsHeading": "WHAT ALL I NEED TO KNOW ?",
+    "facts": [
+      "Treatment duration : 15-20 mins",
+      "Sessions required : Number of sessions depends on your skin concerns.",
+      "Downtime : Downtime varies depending on the depth of the peel. Mild redness, dryness and peeling may occur",
+      "Interval : 4-6 weeks"
+    ],
+    "sections": [
+      {
+        "title": "What Skin Concerns Can It Address ?",
+        "items": [
+          "Acne and acne-prone skin",
+          "Melasma and uneven pigmentation",
+          "Sun damage and tanning",
+          "Dull and tired-looking skin",
+          "Fine lines and early signs of ageing",
+          "Enlarged-looking pores"
+        ]
+      }
+    ],
+    "variantsIntro": "customised for different skin types and concerns.",
+    "variants": [
+      {
+        "name": "MELANOCORRECT PEEL",
+        "description": "Targeted exfoliation to improve appearance of pigmentation , tanning & uneven skin Tone"
+      },
+      {
+        "name": "DERMARESURFACE PEEL",
+        "description": "Controlled exfoliation to promote skin renewal and brightness"
+      },
+      {
+        "name": "ACNECLEAR PEEL",
+        "description": "Formulated peel protocols to address comedonal congestion ,excess oil & acne prone skin"
+      },
+      {
+        "name": "AgeREVIVE PEEL",
+        "description": "Professional exfoliation to improve appearance of fine lines , dullness & uneven skin texture"
+      },
+      {
+        "name": "LUMIeyes PEEL",
+        "description": "Helps improve the appearance of dark circles and tone for a brighter even complexion"
+      }
+    ]
+  },
+  {
+    "category": "TARGETED SKIN NOURISHMENT",
+    "machine": "MESO fusion",
+    "slug": "targeted-skin-nourishment",
+    "sourceRange": [
+      124,
+      142
+    ],
+    "imageKey": "rf",
+    "imagePosition": "50% 65%",
+    "intro": "Give your skin the nourishment it deserves with MONSOON’S customised MesoFusion treatments. Designed to improve skin hydration, enhance radiance and support skin rejuvenation, it delivers selected active ingredients into targeted skin layers through professional techniques.",
+    "howItWorks": [
+      "Depending on the formulation and treatment approach, these ingredients may include hyaluronic acid, vitamins, amino acids and other skin-supporting compounds that is essential for skin cell turnover and revitalization."
+    ],
+    "description": "Give your skin the nourishment it deserves with MONSOON’S customised MesoFusion treatments. Designed to improve skin hydration, enhance radiance and support skin rejuvenation, it delivers selected active ingredients into targeted skin layers through professional techniques. Depending on the formulation and treatment approach, these ingredients may include hyaluronic acid, vitamins, amino acids and other skin-supporting compounds that is essential for skin cell turnover and revitalization.",
+    "factsHeading": "WHAT ALL I NEED TO KNOW ?",
+    "facts": [
+      "TREATMENT DURATION : 30 -60 MINS",
+      "Downtime: Mild redness,tenderness for 3-4 days",
+      "Sessions required: 3-4 , depending upon individual skin concerns",
+      "Interval : 4 weeks"
+    ],
+    "sections": [
+      {
+        "title": "What Skin Concerns Can Mesotherapy Address?",
+        "items": [
+          "Dull and tired-looking skin",
+          "Dehydrated skin",
+          "Uneven skin texture",
+          "Fine lines and early signs of ageing",
+          "Loss of skin radiance",
+          "Hair growth and scalp health",
+          "Overall skin rejuvenation"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "name": "Mesofusion HAIR",
+        "description": "It involves delivering selected formulations into the superficial layers of the scalp. Depending on the formulation, ingredients may include vitamins, amino acids, peptides and other compounds intended to support scalp and hair growth and hair health."
+      }
+    ]
+  },
+  {
+    "category": "SCALP NOURISHMENT & DETOXIFICATION",
+    "machine": "SCALP BIO RENEW",
+    "slug": "scalp-nourishment-and-detoxification",
+    "sourceRange": [
+      143,
+      161
+    ],
+    "imageKey": "analyzer",
+    "intro": "Give your scalp the care and attention it deserves with MONSOON’S advance Scalp Cleansing Treatment. Designed to remove excess oil, impurities, dead skin cells and product buildup, this treatment helps refresh the scalp and maintain a clean, balanced environment.",
+    "howItWorks": [
+      "Whether you experience an oily scalp, product buildup, flakes or scalp congestion, our customised cleansing approach helps leave your scalp feeling fresh, clean and revitalized ,boosting your Hair growth."
+    ],
+    "description": "Give your scalp the care and attention it deserves with MONSOON’S advance Scalp Cleansing Treatment. Designed to remove excess oil, impurities, dead skin cells and product buildup, this treatment helps refresh the scalp and maintain a clean, balanced environment. Whether you experience an oily scalp, product buildup, flakes or scalp congestion, our customised cleansing approach helps leave your scalp feeling fresh, clean and revitalized ,boosting your Hair growth.",
+    "factsHeading": "WHAT ALL I NEED TO KNOW ?",
+    "facts": [
+      "TREATMENT DURATION : 30 -60 MINS",
+      "Downtime: zero downtime",
+      "Sessions required: 3-4 , depending upon individual scalp concerns",
+      "Interval : 2-3 weeks"
+    ],
+    "sections": [
+      {
+        "title": "What Scalp Concerns Can It Help With?",
+        "items": [
+          "Excessively oily scalp",
+          "Product buildup",
+          "Treated and damaged scalp",
+          "scalp congestion",
+          "Flaky scalp",
+          "Dull and weighed-down hair",
+          "Hair loss"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "name": "SCALP BIO PRO",
+        "description": "Designed to address dandruff, excess oil, scalp buildup and irritation, this specialised treatment combines targeted scalp cleansing to help remove flakes, refresh the scalp and maintain a healthier scalp environment. helps manage dandruff and visible flaking."
+      }
+    ]
+  }
+]
