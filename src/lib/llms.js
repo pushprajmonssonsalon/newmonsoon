@@ -2,7 +2,7 @@ import { SITE_URL, ORG } from "./seo";
 import { companyInfo, companyDescriptions, companyFaqs, founderFaqs } from "../data/companyInfo";
 import { SHOW_AESTHETICS } from "./features";
 import { getSalons } from "./api";
-import { aestheticServices, aestheticFaqs } from "../screens/aesthetics/data";
+import { aestheticServices, aestheticsDescription, aestheticFaqs } from "../screens/aesthetics/data";
 import { homeFaqs, franchiseFaqs } from "../screens/faqData";
 import { groupByCity } from "./cities";
 import { INVESTMENT_BAND, LAST_UPDATED, costFaqs, bestFaqs, affordableFaqs } from "./franchiseData";
@@ -16,7 +16,7 @@ const pages = [
   ["Best salon franchise in India", "/best-salon-franchise-in-india", "How to choose a salon franchise in India and why Monsoon Salon is a strong option."],
   ["Affordable salon franchise", "/affordable-salon-franchise", `Low investment salon franchise models starting from ${INVESTMENT_BAND.split(" to ")[0]}.`],
   ...(SHOW_AESTHETICS
-    ? [["Aesthetics", "/aesthetics", "Advanced aesthetic and skin treatments: laser hair reduction, HydraFacial, HIFU, RF and more."]]
+    ? [["Aesthetics", "/aesthetics", aestheticsDescription]]
     : []),
   ["Salon locations", "/salon-location-near-me", "Find a Monsoon Salon near you across India."],
   ["About us", "/about-us", "About the Monsoon Salon brand, its mission and growth plan."],
@@ -93,7 +93,16 @@ export async function buildLlmsFull() {
     "",
     qa(homeFaqs),
     "",
-    ...(SHOW_AESTHETICS ? ["# Aesthetics FAQs", "", qa(aestheticFaqs), ""] : []),
+    ...(SHOW_AESTHETICS ? ["# Aesthetics FAQs", "", qa(aestheticFaqs), "", "# Aesthetics treatments", "", ...aestheticServices.map(service => [
+      `## ${service.category} — ${service.machine}`,
+      service.intro,
+      ...service.howItWorks,
+      service.factsHeading || "",
+      ...service.facts,
+      service.variantsIntro || "",
+      ...service.variants.map(variant => `### ${variant.name}\n${variant.description}`),
+      qa(service.faqs),
+    ].filter(Boolean).join("\n\n")), ""] : []),
     `# Salons by city (${groupByCity(salons).length} cities)`,
     "",
     ...groupByCity(salons).map((c) => `- [${c.name}, ${c.state} (${c.salons.length})](${SITE_URL}/salons/${c.slug})`),

@@ -1,0 +1,122 @@
+{
+  "base": "http://127.0.0.1:3108",
+  "checks": [
+    {
+      "route": "/aesthetics",
+      "viewport": "1440x1000",
+      "width": 1440,
+      "documentWidth": 1425,
+      "h1": "Advanced Aesthetic & Skin Treatments",
+      "scrollBehavior": "smooth",
+      "brokenImages": [],
+      "treatmentCards": 10,
+      "faqs": {
+        "count": 9,
+        "expanding": true,
+        "opened": true,
+        "closed": true,
+        "rapidToggle": true
+      }
+    },
+    {
+      "route": "/aesthetics/deep-hydration-and-radiance",
+      "viewport": "820x1180",
+      "width": 820,
+      "documentWidth": 805,
+      "h1": "HYDRALUXE",
+      "scrollBehavior": "smooth",
+      "brokenImages": [],
+      "treatmentCards": 0,
+      "faqs": {
+        "count": 6,
+        "expanding": true,
+        "opened": true,
+        "closed": true,
+        "rapidToggle": true
+      }
+    },
+    {
+      "route": "/aesthetics/skin-exfoliation-and-rejuvenation",
+      "viewport": "390x844",
+      "width": 390,
+      "documentWidth": 390,
+      "h1": "DERMAPEEL PRO",
+      "scrollBehavior": "smooth",
+      "brokenImages": [],
+      "treatmentCards": 0,
+      "faqs": {
+        "count": 6,
+        "expanding": true,
+        "opened": true,
+        "closed": true,
+        "rapidToggle": true
+      }
+    },
+    {
+      "route": "/aesthetics/laser-hair-reduction",
+      "viewport": "390x844",
+      "width": 390,
+      "documentWidth": 390,
+      "h1": "LASER X PRO",
+      "scrollBehavior": "smooth",
+      "brokenImages": [],
+      "treatmentCards": 0,
+      "faqs": {
+        "count": 4,
+        "expanding": true,
+        "opened": true,
+        "closed": true,
+        "rapidToggle": true
+      }
+    },
+    {
+      "route": "/aesthetics/scalp-nourishment-and-detoxification",
+      "viewport": "1440x1000",
+      "width": 1440,
+      "documentWidth": 1425,
+      "h1": "SCALP BIO RENEW",
+      "scrollBehavior": "smooth",
+      "brokenImages": [],
+      "treatmentCards": 0,
+      "faqs": {
+        "count": 6,
+        "expanding": true,
+        "opened": true,
+        "closed": true,
+        "rapidToggle": true
+      }
+    }
+  ],
+  "screenshots": [
+    "landing-desktop.png",
+    "hydraluxe-tablet.png",
+    "peels-mobile.png"
+  ],
+  "exceptions": [],
+  "consoleErrors": [],
+  "reveals": {
+    "introDuration": "0.9s",
+    "duration": [],
+    "stagger": "90"
+  },
+  "hover": {
+    "card": "matrix(1, 0, 0, 1, 0, -7)",
+    "image": "matrix(1.065, 0, 0, 1.065, 0, 0)",
+    "arrow": "matrix(1, 0, 0, 1, 6, 0)"
+  },
+  "sectionLink": {
+    "hash": "#how-it-works",
+    "top": 100
+  },
+  "reducedMotion": {
+    "preference": true,
+    "animation": "none",
+    "scrollBehavior": "auto",
+    "invisible": false
+  },
+  "reducedMotionKeyboard": {
+    "open": true,
+    "animations": 0
+  },
+  "checkedAt": "2026-12-11T10:59:32.221Z"
+}

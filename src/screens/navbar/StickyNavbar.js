@@ -47,7 +47,7 @@ export default function Header() {
         </Link>
 
         {/* Desktop Nav */}
-        <nav className="hidden md:flex items-center gap-3 xl:gap-6 text-xs lg:text-sm font-medium">
+        <nav aria-label="Main navigation" className="hidden md:flex items-center gap-3 xl:gap-6 text-xs lg:text-sm font-medium">
           <NavLinks />
         </nav>
 
@@ -68,9 +68,12 @@ className="w-full bg-[#8f7229] text-white px-6 py-3 rounded-md font-semibold hov
 
         {/* Mobile Menu Button */}
         <button
+          type="button"
           className="md:hidden text-2xl"
           onClick={() => setOpen(!open)}
-          aria-label="menu"
+          aria-label={open ? "Close navigation menu" : "Open navigation menu"}
+          aria-expanded={open}
+          aria-controls="mobile-navigation"
         >
           {open ? "✕" : "☰"}
         </button>
@@ -78,8 +81,8 @@ className="w-full bg-[#8f7229] text-white px-6 py-3 rounded-md font-semibold hov
 
       {/* Mobile Menu */}
       {open && (
-        <div className="md:hidden border-t bg-white px-4 pb-6 pt-4 space-y-5">
-          <nav className="flex flex-col gap-4 font-medium">
+        <div id="mobile-navigation" className="md:hidden border-t bg-white px-4 pb-6 pt-4 space-y-5">
+          <nav aria-label="Mobile navigation" className="flex flex-col gap-4 font-medium">
             <NavLinks onClick={() => setOpen(false)} />
           </nav>
 

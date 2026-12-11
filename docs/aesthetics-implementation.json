@@ -1,0 +1,167 @@
+{
+  "source": "C:/Users/Administrator/Downloads/monsoon website.docx",
+  "reference": "https://www.biolitedubai.com/non-surgical/advalight-laser-treatment/",
+  "sourceParagraphs": 162,
+  "note": "Ten category headings exist in the supplied file; its numbering repeats 4. Only heading numbering and whitespace were normalised. All treatment sentences, concerns, benefits and details are retained. Descriptions are distributed across the introduction and How does this work without repeating the same paragraph.",
+  "categories": [
+    {
+      "category": "LASER HAIR REDUCTION",
+      "treatment": "LASER X PRO",
+      "url": "/aesthetics/laser-hair-reduction",
+      "variants": [],
+      "existingImageKey": "diode",
+      "sourceRange": [
+        1,
+        13
+      ]
+    },
+    {
+      "category": "DEEP HYDRATION & RADIANCE",
+      "treatment": "HYDRALUXE",
+      "url": "/aesthetics/deep-hydration-and-radiance",
+      "variants": [
+        "HYDRALUXE PRO",
+        "HYDRALUXE SEN",
+        "HYDRALUXE CLEANSE"
+      ],
+      "existingImageKey": "hydra",
+      "sourceRange": [
+        14,
+        31
+      ]
+    },
+    {
+      "category": "TEXTURE REFINEMENT & SKIN TIGHTENING",
+      "treatment": "MICROLIFT PRO",
+      "url": "/aesthetics/texture-refinement-and-skin-tightening",
+      "variants": [],
+      "existingImageKey": "mnrf",
+      "sourceRange": [
+        32,
+        45
+      ]
+    },
+    {
+      "category": "FACE SCULPTING & TIGHTENING",
+      "treatment": "LUMILIFT",
+      "url": "/aesthetics/face-sculpting-and-tightening",
+      "variants": [],
+      "existingImageKey": "hifu",
+      "sourceRange": [
+        46,
+        60
+      ]
+    },
+    {
+      "category": "SKIN REJUVENATION",
+      "treatment": "PICO GENESIS SKIN REVITILIZATION",
+      "url": "/aesthetics/skin-rejuvenation",
+      "variants": [],
+      "existingImageKey": "qSwitch",
+      "sourceRange": [
+        61,
+        75
+      ]
+    },
+    {
+      "category": "NON SURGICAL BODY CONTOURING",
+      "treatment": "Contour X",
+      "url": "/aesthetics/non-surgical-body-contouring",
+      "variants": [],
+      "existingImageKey": "body",
+      "sourceRange": [
+        76,
+        88
+      ]
+    },
+    {
+      "category": "LED light SKIN REJUVENATION",
+      "treatment": "DERMALUXE LED",
+      "url": "/aesthetics/led-light-skin-rejuvenation",
+      "variants": [],
+      "existingImageKey": "rf",
+      "sourceRange": [
+        89,
+        96
+      ]
+    },
+    {
+      "category": "SKIN EXFOLIATION & REJUVENATION",
+      "treatment": "DERMAPEEL PRO",
+      "url": "/aesthetics/skin-exfoliation-and-rejuvenation",
+      "variants": [
+        "MELANOCORRECT PEEL",
+        "DERMARESURFACE PEEL",
+        "ACNECLEAR PEEL",
+        "AgeREVIVE PEEL",
+        "LUMIeyes PEEL"
+      ],
+      "existingImageKey": "qSwitch",
+      "sourceRange": [
+        97,
+        123
+      ]
+    },
+    {
+      "category": "TARGETED SKIN NOURISHMENT",
+      "treatment": "MESO fusion",
+      "url": "/aesthetics/targeted-skin-nourishment",
+      "variants": [
+        "Mesofusion HAIR"
+      ],
+      "existingImageKey": "rf",
+      "sourceRange": [
+        124,
+        142
+      ]
+    },
+    {
+      "category": "SCALP NOURISHMENT & DETOXIFICATION",
+      "treatment": "SCALP BIO RENEW",
+      "url": "/aesthetics/scalp-nourishment-and-detoxification",
+      "variants": [
+        "SCALP BIO PRO"
+      ],
+      "existingImageKey": "analyzer",
+      "sourceRange": [
+        143,
+        161
+      ]
+    }
+  ],
+  "legacyRedirects": {
+    "/aesthetics/laser-skin-treatments": "/aesthetics/skin-rejuvenation",
+    "/aesthetics/skin-rejuvenation-and-tightening": "/aesthetics/texture-refinement-and-skin-tightening",
+    "/aesthetics/non-surgical-skin-lifting": "/aesthetics/face-sculpting-and-tightening",
+    "/aesthetics/advanced-facial-treatments": "/aesthetics/deep-hydration-and-radiance",
+    "/aesthetics/body-sculpting-and-fat-reduction": "/aesthetics/non-surgical-body-contouring",
+    "/aesthetics/skin-tightening-and-firming": "/aesthetics/texture-refinement-and-skin-tightening",
+    "/aesthetics/skin-analysis-and-assessment": "/aesthetics"
+  },
+  "retiredCategory": "Skin analysis is absent from the real source; the old analysis URL redirects to /aesthetics rather than inventing a treatment.",
+  "images": "All eight original treatment assets and the existing hero image remain byte-for-byte unchanged. Two existing assets are reused to cover the two additional categories. No new photography was added.",
+  "design": "Existing typography, colours, hero/grid/detail layout and images retained. Reference-inspired 900ms staggered fade-up and left/right reveals, card lift and image zoom, moving card arrows, animated link underlines, image hovers and expanding native accordions. Reduced-motion preferences disable animation; content remains in server HTML and native accordions work without JavaScript. Mobile treatment pills scroll horizontally instead of wrapping to prevent font-swap shifts. Hero heading and image remain visible during motion.",
+  "removed": "Empty detail fields, coming-soon text, generic payment/free-consultation FAQs, and generic testimonials not provided in the source were removed from Aesthetics pages only. The shared testimonial component and other pages are unchanged.",
+  "seo": "Source-backed metadata, canonical URLs, Service and FAQ schema; primary Organization referenced by ID. Ten canonical URLs in sitemap and LLM discovery. Seven old category URLs redirect permanently through Next configuration. Existing /services legacy redirects point to current categories.",
+  "validation": {
+    "build": "Passed: production build including the existing 73 API-backed city pages.",
+    "automatedChecks": 45,
+    "contentReport": "docs/aesthetics-validation.json",
+    "browserReport": "docs/aesthetics-browser-validation.json",
+    "performanceReport": "docs/aesthetics-performance-validation.json"
+  },
+  "deployment": "Not deployed. Use the normal EC2 build/restart process; no new environment variables or dependencies are required.",
+  "faqs": "Restored nine landing FAQs and source-backed treatment-specific questions on all ten detail pages. Answers cover descriptions, concerns, sessions, intervals, duration, downtime, variants, benefits and results where supplied. Missing or unsupported information is omitted. Visible FAQ content and FAQPage structured data share one source; landing FAQs are also in LLM discovery.",
+  "referenceInspection": "Inspected the live Biolite Advalight page in Chrome. Observed AOS fade-up, fade-left and fade-right with 0.9s cubic-bezier(.25,.46,.45,.94) transitions, staggered sections and expandable FAQ groups. Implemented matching interaction patterns using native browser animation APIs without adding dependencies or copying fonts, colours, images or content.",
+  "performance": [
+    "Serve responsive WebP variants through Next.js optimization while preserving all original photo assets and crops.",
+    "Use getImageProps on the server for static card and secondary treatment photos, avoiding per-photo client state.",
+    "Disable automatic prefetching for the treatment card catalog.",
+    "Prioritize the above-fold treatment image.",
+    "Keep the main heading and hero image visible during entrance motion.",
+    "Batch animation layout reads before attribute writes.",
+    "Make the mobile treatment selector horizontally scrollable to prevent font-swap row changes.",
+    "Add descriptive treatment-link names, named navigation regions and expanded state to the mobile menu.",
+    "Remove backdrop blur from treatment cards."
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "checkedAt": "2026-12-11T10:59:09.769Z",
+  "environment": "Local Next.js production build; Chrome mobile simulation; third-party integrations left enabled. These are local lab results, not deployed EC2 field measurements. The initial landing baseline used a separate Chrome launcher; subsequent audits used the shared headless Chrome instance, so its score comparison is not strictly controlled.",
+  "before": {
+    "landing": {
+      "source": "mobile-before.json",
+      "version": "12.8.2",
+      "formFactor": "mobile",
+      "scores": {
+        "performance": 93,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "metrics": {
+        "first-contentful-paint": 1262.2347,
+        "largest-contentful-paint": 2956.86225,
+        "total-blocking-time": 116.01019999999994,
+        "cumulative-layout-shift": 0,
+        "speed-index": 2553.120925144081,
+        "total-byte-weight": 13632330
+      }
+    },
+    "microlift": {
+      "source": "detail-before.json",
+      "version": "12.8.2",
+      "formFactor": "mobile",
+      "scores": {
+        "performance": 68,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "metrics": {
+        "first-contentful-paint": 1230.8007,
+        "largest-contentful-paint": 8720.533800000001,
+        "total-blocking-time": 50,
+        "cumulative-layout-shift": 0.1706587184888223,
+        "speed-index": 2252.695925872282,
+        "total-byte-weight": 1366464
+      }
+    }
+  },
+  "after": {
+    "landing": {
+      "source": "mobile-final.json",
+      "version": "12.8.2",
+      "formFactor": "mobile",
+      "scores": {
+        "performance": 89,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "metrics": {
+        "first-contentful-paint": 1089.9646,
+        "largest-contentful-paint": 2751.4557499999996,
+        "total-blocking-time": 315.0177000000001,
+        "cumulative-layout-shift": 0,
+        "speed-index": 1999.8694042032425,
+        "total-byte-weight": 465419
+      }
+    },
+    "microlift": {
+      "source": "detail-final.json",
+      "version": "12.8.2",
+      "formFactor": "mobile",
+      "scores": {
+        "performance": 95,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "metrics": {
+        "first-contentful-paint": 1230.9048,
+        "largest-contentful-paint": 2843.254,
+        "total-blocking-time": 45,
+        "cumulative-layout-shift": 0.002038897267904985,
+        "speed-index": 1445.400154542347,
+        "total-byte-weight": 414573
+      }
+    }
+  },
+  "changes": [
+    "Serve responsive WebP variants through Next.js optimization while preserving all original photo assets and crops.",
+    "Use getImageProps on the server for static card and secondary treatment photos, avoiding per-photo client state.",
+    "Disable automatic prefetching for the treatment card catalog.",
+    "Prioritize the above-fold treatment image.",
+    "Keep the main heading and hero image visible during entrance motion.",
+    "Batch animation layout reads before attribute writes.",
+    "Make the mobile treatment selector horizontally scrollable to prevent font-swap row changes.",
+    "Add descriptive treatment-link names, named navigation regions and expanded state to the mobile menu.",
+    "Remove backdrop blur from treatment cards."
+  ],
+  "agentic": {
+    "llmsStatus": 200,
+    "llmsLinksToAesthetics": true,
+    "limitation": "Installed Lighthouse 12.8.2 does not include the newer Agentic Browsing category. Exact failing item from the user report remains unavailable; no 3/3 claim is made. Accessibility, HTML links, llms.txt and CLS checked separately."
+  },
+  "validation": {
+    "productionBuild": "Passed; 106 static pages including existing 73 city pages.",
+    "sourceChecks": 45,
+    "browser": "Desktop/tablet/mobile, keyboard FAQ, animated accordion, card hovers and reduced motion passed."
+  }
+}
