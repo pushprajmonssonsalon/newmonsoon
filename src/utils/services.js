@@ -1,4 +1,5 @@
 import axios from "axios";
+import { publicSalonContact } from "../lib/publicContact";
 
 export const BASE_URL = "https://www.monsoonsalon.com/api/";
 export const BASE_URL2 = "https://crm.smartsalon.in/";
@@ -35,7 +36,14 @@ const getApiCall = (endpoint, success, failur) => {
   instance
     .get(endpoint)
     .then((res) => {
-      success(res?.data?.data);
+      const data = res?.data?.data;
+      if (endpoint === "salons") {
+        success(Array.isArray(data) ? data.map(publicSalonContact) : data);
+      } else if (endpoint.startsWith("getSingleSalonDetail?")) {
+        success(publicSalonContact(data));
+      } else {
+        success(data);
+      }
     })
     .catch((error) => {
       failur("error", error);

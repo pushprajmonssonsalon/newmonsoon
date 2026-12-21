@@ -43,7 +43,9 @@ export default async function Page({ params }) {
         ? { geo: { "@type": "GeoCoordinates", latitude: salon.latitude, longitude: salon.longitude } }
         : {}),
       url,
-      telephone: seo.phone ? `+91-${seo.phone}` : "+91-9315788084",
+      ...(!salon.hidePhoneContact
+        ? { telephone: seo.phone ? `+91-${seo.phone}` : "+91-9315788084" }
+        : {}),
       openingHours: OPENING_HOURS_SCHEMA,
       areaServed: seo.city || seo.state,
       brand: { "@id": `${SITE_URL}/#organization` },

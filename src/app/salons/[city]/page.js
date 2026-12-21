@@ -78,7 +78,7 @@ export default async function Page({ params }) {
               addressRegion: city.state,
               addressCountry: "IN",
             },
-            ...(phone ? { telephone: `+91-${phone}` } : { telephone: ORG.phone }),
+            ...(!s.hidePhoneContact ? (phone ? { telephone: `+91-${phone}` } : { telephone: ORG.phone }) : {}),
             ...(s.latitude && s.longitude
               ? { geo: { "@type": "GeoCoordinates", latitude: s.latitude, longitude: s.longitude } }
               : {}),
@@ -132,12 +132,12 @@ export default async function Page({ params }) {
                     </h3>
                     <p className="text-neutral-600 mt-2">{salonAddress(s)}</p>
                     <p className="text-neutral-600 mt-2">Timings: {SALON_TIMINGS}</p>
-                    <p className="mt-2">
+                    {!s.hidePhoneContact && <p className="mt-2">
                       Phone:{" "}
                       <a href={`tel:+91${phone || "9315788084"}`} className="text-[#8f7229] underline">
                         {phone ? `+91 ${phone}` : ORG.phone}
                       </a>
-                    </p>
+                    </p>}
                     <p className="mt-3">
                       <a href={mapLink(s)} target="_blank" rel="noopener noreferrer" className="text-[#8f7229] underline">
                         View on Google Maps

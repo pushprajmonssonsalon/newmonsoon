@@ -1,5 +1,6 @@
 // Shared data for the /salons/[city] pages and the salon detail pages.
 import { cityOf, stateOf, areaOf } from "./cities";
+import { isHiddenPublicPhone } from "./publicContact";
 
 // Same timings the Locations page already shows for every salon.
 export const SALON_TIMINGS = "10:00 AM - 10:00 PM, all days";
@@ -21,7 +22,7 @@ export const salonDisplayName = (salon) =>
 
 export const salonPhone = (salon) => {
   const digits = String(salon?.phone || salon?.phoneNumber || salon?.contactNumber || "").replace(/\D/g, "");
-  return digits.length >= 10 ? digits.slice(-10) : null;
+  return digits.length >= 10 && !isHiddenPublicPhone(digits) ? digits.slice(-10) : null;
 };
 
 export const salonAddress = (salon) => [salon?.address, salon?.address2].filter(Boolean).join(", ");
