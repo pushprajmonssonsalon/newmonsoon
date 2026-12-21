@@ -297,7 +297,7 @@ const SingleLocation = ({
             </p>
           </div>
         </div>
-        {/* Enhanced Contact Section */}
+        {/* Contact cards hidden. Restore this section when contact details are updated.
         <div className="mt-12 w-full bg-gradient-to-br from-gray-50 to-blue-50 rounded-2xl p-8">
           <h2 className="text-2xl font-bold text-center text-gray-900 mb-8">
             Ready to Transform Your Look?
@@ -318,6 +318,7 @@ const SingleLocation = ({
               </p>
             </a>
 
+            Call and WhatsApp: update the contact number before restoring these cards.
             <a
               href="tel:+919315743367"
               className="group flex flex-col items-center justify-center bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition-all transform hover:scale-105"
@@ -345,6 +346,7 @@ const SingleLocation = ({
             </a>
           </div>
         </div>
+        */}
 
         {nearbyLocations.length > 0 && (
           <div className="mt-12 w-full">

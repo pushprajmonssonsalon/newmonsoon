@@ -1,4 +1,5 @@
 // Server-side helpers for the Monsoon API (used by generateMetadata / sitemap / JSON-LD).
+import { publicSalonContact } from "./publicContact";
 const BASE_URL = "https://www.monsoonsalon.com/api/";
 
 async function apiGet(endpoint) {
@@ -19,6 +20,6 @@ export const getBanners = async () => {
   const res = await apiGet("bannerList");
   return Array.isArray(res) ? res : [];
 };
-export const getSalons = async () => (await apiGet("salons")) || [];
-export const getSalonById = (id) =>
-  apiGet(`getSingleSalonDetail?id=${encodeURIComponent(id)}`);
+export const getSalons = async () => ((await apiGet("salons")) || []).map(publicSalonContact);
+export const getSalonById = async (id) =>
+  publicSalonContact(await apiGet(`getSingleSalonDetail?id=${encodeURIComponent(id)}`));

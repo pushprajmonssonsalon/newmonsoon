@@ -183,11 +183,13 @@ const PrivacyAndPolicy = () => {
         periodically for any changes. Changes to this Privacy Policy are
         effective when they are posted on this page.
       </p>
+      {/* Disabled: update the contact number before uncommenting this section.
       <h2 className="text-xl font-bold text-black ">Contact Us</h2>
       <p className="mt-4 text-sm">
         For any questions about this Privacy Policy, please contact us at
         +919315743367
       </p>
+      */}
     </div>
   );
 };
